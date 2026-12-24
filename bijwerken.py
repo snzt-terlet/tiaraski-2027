@@ -46,7 +46,7 @@ def lees(h):
     h = re.sub(r'\s+', ' ', h)
     m = re.search(r'Mise à jour le (\d\d)/(\d\d)/(\d{4}) à (\d\d):(\d\d)', html.unescape(h)); eis(m, 'geen datum gevonden')
     stand = datetime.datetime(int(m[3]), int(m[2]), int(m[1]), int(m[4]), int(m[5]), tzinfo=zoneinfo.ZoneInfo('Europe/Paris'))
-    kop = {k: (int(a), int(b)) for k, a, b in re.findall(r'image/base/(\w+)\.svg" class="image"></span> <span class="text default"><span class="strong">(\d+)</span>/(\d+)', h)}
+    kop = {k: (int(a), int(b)) for k, a, b in re.findall(r'image/base/(\w+)\.svg" class="image"></span> <span class="text \w+"><span class="strong">(\d+)</span>/(\d+)', h)}
     eis('telecabine' in kop, 'geen totaal aantal liften gevonden')
     # liften per gebied
     gebieden, nu = {}, None

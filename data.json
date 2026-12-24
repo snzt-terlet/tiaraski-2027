@@ -1,0 +1,756 @@
+{
+ "bijgewerkt": "2026-12-24T11:50:00+01:00",
+ "lawine": 3,
+ "hoogte": {
+  "nu": [
+   {
+    "d": "2026-11-20",
+    "berg": 90,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-11-23",
+    "berg": 150,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-12-06",
+    "berg": 150,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-12-12",
+    "berg": 240,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-12-13",
+    "berg": 230,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-12-20",
+    "berg": 260,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-12-21",
+    "berg": 255,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-12-23",
+    "berg": 250,
+    "midden": 114,
+    "dal": 48,
+    "v": false
+   },
+   {
+    "d": "2026-12-24",
+    "berg": 247,
+    "midden": 101,
+    "dal": 48,
+    "v": false
+   }
+  ],
+  "vorig": [
+   {
+    "d": "2025-11-04",
+    "berg": 80,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-11-20",
+    "berg": 85,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-11-25",
+    "berg": 150,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-12-01",
+    "berg": 180,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-12-08",
+    "berg": 175,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-12-10",
+    "berg": 149,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-12-20",
+    "berg": 150,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-12-26",
+    "berg": 110,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2025-12-27",
+    "berg": 100,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-01-03",
+    "berg": 100,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-01-09",
+    "berg": 150,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-01-12",
+    "berg": 230,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-01-15",
+    "berg": 220,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-01-18",
+    "berg": 180,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-01-26",
+    "berg": 190,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-01-31",
+    "berg": 200,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-02-07",
+    "berg": 210,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-02-13",
+    "berg": 270,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-02-15",
+    "berg": 290,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-02-17",
+    "berg": 340,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-02-22",
+    "berg": 360,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-02-28",
+    "berg": 350,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-03-03",
+    "berg": 335,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-03-08",
+    "berg": 320,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-03-15",
+    "berg": 340,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-03-17",
+    "berg": 320,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-03-20",
+    "berg": 310,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-03-26",
+    "berg": 330,
+    "midden": null,
+    "dal": null,
+    "v": false
+   },
+   {
+    "d": "2026-03-31",
+    "berg": 335,
+    "midden": null,
+    "dal": null,
+    "v": false
+   }
+  ]
+ },
+ "vers": [
+  {
+   "d": "2026-12-18",
+   "cm": 0,
+   "v": false
+  },
+  {
+   "d": "2026-12-19",
+   "cm": 10,
+   "v": false
+  },
+  {
+   "d": "2026-12-20",
+   "cm": 50,
+   "v": false
+  },
+  {
+   "d": "2026-12-21",
+   "cm": 56,
+   "v": false
+  },
+  {
+   "d": "2026-12-22",
+   "cm": 61,
+   "v": false
+  },
+  {
+   "d": "2026-12-23",
+   "cm": 0,
+   "v": false
+  },
+  {
+   "d": "2026-12-24",
+   "cm": 0,
+   "v": false
+  }
+ ],
+ "temp": [
+  {
+   "d": "2026-12-23",
+   "berg": [
+    -10,
+    -6
+   ],
+   "midden": [
+    -8,
+    -4
+   ],
+   "dal": [
+    -3,
+    -3
+   ],
+   "v": false
+  },
+  {
+   "d": "2026-12-24",
+   "berg": [
+    -6,
+    -2
+   ],
+   "midden": [
+    -3,
+    1
+   ],
+   "dal": [
+    -3,
+    5
+   ],
+   "v": false
+  }
+ ],
+ "pistes": {
+  "groen": [
+   12,
+   14
+  ],
+  "blauw": [
+   48,
+   49
+  ],
+  "rood": [
+   31,
+   35
+  ],
+  "zwart": [
+   10,
+   17
+  ]
+ },
+ "sectoren": [
+  {
+   "naam": "Villaroger",
+   "liften": [
+    {
+     "naam": "Villaroger",
+     "type": "gondel",
+     "uren": "09:00–16:05",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Droset",
+     "type": "stoeltjeslift",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Rhonaz",
+     "type": "sleeplift",
+     "uren": "09:05–16:00",
+     "open": true,
+     "opm": "Pauze 12:30–13:30"
+    },
+    {
+     "naam": "Azure",
+     "type": "touwlift",
+     "uren": "09:10–16:00",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Arc 2000",
+   "liften": [
+    {
+     "naam": "Aiguille Rouge",
+     "type": "kabelbaan",
+     "uren": "09:45–15:35",
+     "open": true,
+     "opm": "Alleen voor ervaren skiërs"
+    },
+    {
+     "naam": "Varet",
+     "type": "gondel",
+     "uren": "09:15–16:05",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Arcabulle",
+     "type": "stoeltjeslift",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Pre St Esprit",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Bois de l'Ours",
+     "type": "stoeltjeslift",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Comborciere",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Marmottes",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Plagnettes",
+     "type": "stoeltjeslift",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Grand Col",
+     "type": "stoeltjeslift",
+     "uren": "09:30–16:05",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Lanchettes",
+     "type": "stoeltjeslift",
+     "uren": "09:05–16:15",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "St Jacques",
+     "type": "stoeltjeslift",
+     "uren": "09:05–16:15",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Lac des Combes",
+     "type": "sleeplift",
+     "uren": "08:45–16:15",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Rhodos",
+     "type": "sleeplift",
+     "uren": "08:45–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Eldorador",
+     "type": "loopband",
+     "uren": "09:00–16:45",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Eterlou",
+     "type": "loopband",
+     "uren": "09:20–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Flamme Olympique",
+     "type": "loopband",
+     "uren": "09:05–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Plan Vert",
+     "type": "touwlift",
+     "uren": "09:10–16:35",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Cabriolet",
+     "type": "gondel",
+     "uren": "08:30–23:30",
+     "open": true,
+     "opm": "Pauze 21:00–21:30"
+    }
+   ]
+  },
+  {
+   "naam": "Arc 1600",
+   "liften": [
+    {
+     "naam": "Funiculaire",
+     "type": "kabelspoor",
+     "uren": "07:30–21:00",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Arpette",
+     "type": "stoeltjeslift",
+     "uren": "09:10–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Cachette",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Mont Blanc",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:25",
+     "open": false,
+     "opm": "Technische storing, opening verwacht"
+    },
+    {
+     "naam": "Clocheret",
+     "type": "stoeltjeslift",
+     "uren": "09:15–16:10",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Combettes",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:40",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Millerette",
+     "type": "sleeplift",
+     "uren": "09:00–16:30",
+     "open": false,
+     "opm": ""
+    },
+    {
+     "naam": "Snowpark",
+     "type": "sleeplift",
+     "uren": "09:15–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Tommelet",
+     "type": "sleeplift",
+     "uren": "09:00–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Vezaille",
+     "type": "sleeplift",
+     "uren": "09:15–16:20",
+     "open": false,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Arc 1800",
+   "liften": [
+    {
+     "naam": "Dahu",
+     "type": "kabelbaan",
+     "uren": "08:30–23:00",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Transarc 1",
+     "type": "gondel",
+     "uren": "09:00–16:10",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Transarc 2",
+     "type": "gondel",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Villards",
+     "type": "gondel",
+     "uren": "09:00–20:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Carreley",
+     "type": "stoeltjeslift",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Vagere",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Charmettoger",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:15",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Jardin Alpin",
+     "type": "stoeltjeslift",
+     "uren": "08:45–16:05",
+     "open": true,
+     "opm": "Pauze 11:30–12:30"
+    },
+    {
+     "naam": "1ere Glisse 1800",
+     "type": "loopband",
+     "uren": "10:15–16:30",
+     "open": true,
+     "opm": "Pauze 12:30–13:30"
+    },
+    {
+     "naam": "1ers Virages 1800",
+     "type": "touwlift",
+     "uren": "09:00–19:30",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  },
+  {
+   "naam": "Peisey-Vallandry",
+   "liften": [
+    {
+     "naam": "Televillage",
+     "type": "gondel",
+     "uren": "08:30–19:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Vallandry",
+     "type": "gondel",
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Derby",
+     "type": "stoeltjeslift",
+     "uren": "09:15–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Grizzly",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Peisey",
+     "type": "stoeltjeslift",
+     "uren": "09:00–16:30",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "2300",
+     "type": "stoeltjeslift",
+     "uren": "09:15–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Parchey",
+     "type": "stoeltjeslift",
+     "uren": "08:50–16:15",
+     "open": true,
+     "opm": "Pauze 12:00–13:00"
+    },
+    {
+     "naam": "1er Virages",
+     "type": "sleeplift",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "Cabri",
+     "type": "sleeplift",
+     "uren": "09:15–16:25",
+     "open": true,
+     "opm": ""
+    },
+    {
+     "naam": "1ere Glisse",
+     "type": "loopband",
+     "uren": "09:05–16:20",
+     "open": true,
+     "opm": ""
+    }
+   ]
+  }
+ ]
+}

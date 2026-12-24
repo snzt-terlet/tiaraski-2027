@@ -3,7 +3,7 @@
 
 Gebruik: python3 bijwerken.py            (haalt het bulletin op)
          python3 bijwerken.py pagina.html (leest een opgeslagen pagina, om te testen)
-Er wordt niets opgeslagen als de aantallen niet kloppen.
+Er wordt niets opgeslagen als er liften, pistes of sneeuwhoogtes ontbreken.
 """
 import datetime, html, json, pathlib, re, sys, unicodedata, urllib.request, zoneinfo
 URL = 'https://bulletin.lumiplan.pro/bulletin.php?station=les-arcs&region=alpes&pays=france&lang=fr'
@@ -63,7 +63,8 @@ def lees(h):
     eis(set(gebieden) == set(GEBIED), f'gebieden gevonden: {sorted(gebieden)}')
     L = [l for g in gebieden.values() for l in g]; op, tot = kop['telecabine']
     eis(len(L) == tot, f'{len(L)} liften gelezen, bulletin telt {tot}')
-    eis(sum(l['open'] for l in L) == op, f"{sum(l['open'] for l in L)} open liften gelezen, bulletin telt {op}")
+    # rond openen en sluiten loopt de samenvatting van het bulletin niet gelijk met de status per lift; die laatste is leidend
+    if (n := sum(l['open'] for l in L)) != op: print(f'Let op: {n} liften staan op open, de samenvatting van het bulletin telt {op}')
     pistes = {nl: list(kop.get('piste_' + fr, (0, 0))) for fr, nl in (('verte', 'groen'), ('bleue', 'blauw'), ('rouge', 'rood'), ('noire', 'zwart'))}
     eis(all(0 <= a <= b and b for a, b in pistes.values()), f'pistes: {pistes}')
     # weer en sneeuw per hoogte

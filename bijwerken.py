@@ -5,7 +5,7 @@ Gebruik: python3 bijwerken.py            (haalt het bulletin op)
          python3 bijwerken.py pagina.html (leest een opgeslagen pagina, om te testen)
 Er wordt niets opgeslagen als er liften, pistes of sneeuwhoogtes ontbreken.
 """
-import datetime, html, json, pathlib, re, sys, unicodedata, urllib.request, zoneinfo
+import datetime, html, json, pathlib, re, sys, time, unicodedata, urllib.request, zoneinfo
 URL = 'https://bulletin.lumiplan.pro/bulletin.php?station=les-arcs&region=alpes&pays=france&lang=fr'
 P = pathlib.Path(__file__).with_name('data.json')
 TYPES = dict(FUNI='kabelspoor', TPH='kabelbaan', TC='gondel', TB='gondel', TSD='stoeltjeslift', TSDB='stoeltjeslift', TS='stoeltjeslift',
@@ -14,8 +14,10 @@ GEBIED = {'VILLAROGER': 'Villaroger', 'ARC 2000': 'Arc 2000', 'ARC 1600': 'Arc 1
 HOOGTE = {'GRAND COL': 'berg', 'ARC 2000': 'midden', 'ARC 1600': 'dal'}
 KLEIN = {'de', 'du', 'des', 'le', 'la', 'les', 'et'}
 
+class Onvolledig(Exception): pass
+
 def eis(ok, tekst):
-    if not ok: sys.exit('NIET OPGESLAGEN: ' + tekst)
+    if not ok: raise Onvolledig(tekst)
 
 def tekst(s):
     return ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', s or '')).split())
@@ -81,11 +83,22 @@ def lees(h):
     eis(sneeuw['berg'] is not None, 'geen sneeuwhoogte voor de berg gevonden')
     return stand, gebieden, pistes, sneeuw, temp, max(gevaar, default=None)
 
-if len(sys.argv) > 1: h = pathlib.Path(sys.argv[1]).read_text(encoding='utf-8')
-else:
+def ophalen():
+    if len(sys.argv) > 1: return pathlib.Path(sys.argv[1]).read_text(encoding='utf-8')
     v = urllib.request.Request(URL, headers={'User-Agent': 'tiaraski-2027 (+https://github.com/snzt-terlet/tiaraski-2027)'})
-    with urllib.request.urlopen(v, timeout=60) as r: h = r.read().decode('utf-8', 'replace')
-stand, gebieden, pistes, sneeuw, temp, lawine = lees(h)
+    with urllib.request.urlopen(v, timeout=40) as r: return r.read().decode('utf-8', 'replace')
+
+# Het bulletin is soms even leeg of onbereikbaar: drie pogingen. Lukt het dan nog niet, dan blijft de
+# vorige stand staan. Pas als die ouder is dan een dag geldt de run als mislukt (en mailt GitHub).
+for poging in range(3):
+    if poging: time.sleep(30)
+    try: stand, gebieden, pistes, sneeuw, temp, lawine = lees(ophalen()); break
+    except (Onvolledig, OSError) as e: fout = e; print(f'Poging {poging + 1}: {e}')
+else:
+    vorige = datetime.datetime.fromisoformat(json.loads(P.read_text(encoding='utf-8'))['bijgewerkt'])
+    oud = datetime.datetime.now(datetime.timezone.utc) - vorige
+    if oud > datetime.timedelta(days=1): sys.exit(f'NIET OPGESLAGEN, stand is ouder dan een dag: {fout}')
+    print('Niet opgeslagen; de vorige stand blijft staan.'); sys.exit()
 D = json.loads(P.read_text(encoding='utf-8')); dag = stand.date().isoformat()
 D['hoogte']['nu'] = [r for r in D['hoogte']['nu'] if not r['v'] and r['d'] < dag] + [dict(d=dag, **sneeuw, v=False)]
 D['temp'] = [r for r in D['temp'] if r['d'] < dag][-13:] + [dict(d=dag, **temp, v=False)]

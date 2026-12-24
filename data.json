@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T12:56:00+01:00",
+ "bijgewerkt": "2026-12-24T14:19:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -555,8 +555,8 @@
      "naam": "Mont Blanc",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": false,
-     "opm": "Technische storing, opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Clocheret",

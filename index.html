@@ -20,9 +20,10 @@ button,.btn{font:600 16px Barlow,sans-serif;min-height:44px;padding:9px 14px;bor
 button[aria-pressed=true],.btn{background:var(--sky);color:#fff;border-color:var(--sky)}:focus-visible{outline:3px solid var(--dal);outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html[lang=en] tr.f td:first-child::after{content:" forecast"}
 </style></head><body>
-<style>header{background:var(--sky);color:#fff;padding-top:24px}header .m{color:#fbdcea}.hero{position:relative;height:350px;margin-top:4px}.hero svg{position:absolute;inset:0;height:100%}.lv{position:absolute;color:#2b1022}.lv b{display:block;font-size:14px;font-weight:600}.lv .num{font-size:46px;font-weight:700}.lv small{font-size:14px}.sky{color:#fff}</style>
-<header><div class="w"><h1>Tiaraski 2027</h1><p id="stand" class="m">Les Arcs · gegevens laden…</p></div>
+<style>.kopbalk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;align-items:start}#stand{grid-column:1/-1}.taal{display:flex;border:1.5px solid #fff;border-radius:6px;overflow:hidden}.taal button{border:0;border-radius:0;color:#fff;background:none;min-width:44px;padding:9px 10px}.taal button[aria-pressed=true]{background:#fff;color:#a01a58}.taal button:focus-visible{outline-color:#ffd35c;outline-offset:-4px}header{background:var(--sky);color:#fff;padding-top:24px}header .m{color:#fbdcea}.hero{position:relative;height:350px;margin-top:4px}.hero svg{position:absolute;inset:0;height:100%}.lv{position:absolute;color:#2b1022}.lv b{display:block;font-size:14px;font-weight:600}.lv .num{font-size:46px;font-weight:700}.lv small{font-size:14px}.sky{color:#fff}</style>
+<header><div class="w kopbalk"><h1>Tiaraski 2027</h1><div class="taal" role="group" aria-label="Taal / Language"><button id="l-nl" lang="nl" aria-label="Nederlands" aria-pressed="true">NL</button><button id="l-en" lang="en" aria-label="English" aria-pressed="false">EN</button></div><p id="stand" class="m">Les Arcs · gegevens laden…</p></div>
 <div class="hero"><svg viewBox="0 0 400 350" preserveAspectRatio="none" aria-hidden="true"><path fill="#d983ae" d="M0 210 60 130 105 170 190 60 250 130 300 90 400 190V350H0Z"/><path fill="#fff" d="M0 270 70 215 130 235 235 75 262 105 285 95 400 235V350H0Z"/><path fill="#f6dbe8" d="M235 75 262 105 285 95 400 235V350H330L285 230 262 190Z"/><path fill="#ffd35c" d="M221 78 216 48 226 60 230 42 236 58 241 36 246 58 252 42 256 60 266 48 261 78Q241 70 221 78Z"/><path fill="#1c5c4d" d="M300 350l8-20 10 14 12-28 12 24 10-18 12 20 12-26 12 22 12-14V350Z"/></svg>
 <div class="lv sky" style="left:16px;top:14px"><b>Berg, 3000 m</b><span class="num" id="hb">–</span> cm<br><small id="tb"></small></div>
 <div class="lv" style="left:40%;top:172px"><b>Midden, 2000 m</b><span class="num" id="hm">–</span> cm<br><small id="tm"></small></div>
@@ -46,8 +47,104 @@ button[aria-pressed=true],.btn{background:var(--sky);color:#fff;border-color:var
 <h3 style="margin:20px 0 0">Open pistes</h3><div class="ps" id="ps"></div><div class="row" id="chips"></div><ul id="lijst"></ul></div></section>
 <section><div class="w m"><h2 style="font-size:24px;color:var(--ink)">Bronnen</h2><p>Verse sneeuw en temperatuur, bij elk bezoek opnieuw opgehaald: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Liften, pistes, lawinegevaar en gemeten sneeuwhoogte: <a href="https://bulletin.lumiplan.pro/bulletin.php?station=les-arcs&amp;region=alpes&amp;pays=france&amp;lang=fr">bulletin van Les Arcs</a>. Live pistekaart: <a href="https://lumiplay.link/interactive-map/Paradiski/fr">Lumiplan</a>. Eerdere sneeuwhoogtes: <a href="https://www.skipass.com/neige/les-arcs.html">Skipass</a>.</p><p>Dit is geen officiële app van Les Arcs. Controleer ter plaatse altijd de borden en het lawinebericht.</p></div></section>
 <script>{
-const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),nl=n=>n==null?'–':String(n).replace('.',',').replace('-','−');
-const dt=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},fd=(s,o={weekday:'short',day:'numeric',month:'short'})=>dt(s).toLocaleDateString('nl-NL',o),kort=s=>fd(s,{day:'numeric',month:'short'});
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),nl=n=>n==null?'–':String(n).replace('.',taal==='en'?'.':',').replace('-','−');
+const EN={
+ "Berg, 3000 m": "Upper, 3000 m",
+ "Midden, 2000 m": "Middle, 2000 m",
+ "Dal, 1600 m": "Lower, 1600 m",
+ "Sneeuwhoogte": "Snow depth",
+ "Deze winter": "This winter",
+ "Vorige winter": "Last winter",
+ "Verse sneeuw per dag": "Fresh snow per day",
+ "Temperatuur": "Temperature",
+ "Webcams": "Webcams",
+ "De beelden openen op de Nederlandse site van Les Arcs.": "The images open on the Les Arcs website.",
+ "Het hoogste punt van Les Arcs: handig voor zicht, wolken en wind.": "The highest point of Les Arcs: useful for visibility, cloud and wind.",
+ "Arcabulle, boven Arc 1800": "Arcabulle, above Arc 1800",
+ "De pistes tussen Arc 1800 en Arc 2000: hier zie je hoe de sneeuw erbij ligt.": "The slopes between Arc 1800 and Arc 2000: see what the snow looks like.",
+ "Pistekaart en liften": "Piste map and lifts",
+ "Liftstatus van nu (Franstalig)": "Lift status right now (in French)",
+ "Live pistekaart": "Live piste map",
+ "Tik om de kaart te bedienen": "Tap to use the map",
+ "Kaart vastzetten": "Lock the map",
+ "Open op volledig scherm": "Open full screen",
+ "Groen vinkje is open, rood kruis is dicht. Tik op een lift of piste voor details. De kaart is van Paradiski en heeft Franse knoppen: \"Rechercher\" is zoeken, \"Ouvert actuellement\" is nu open, \"Remontées mécaniques\" zijn de liften. Links op de kaart ligt Les Arcs, rechts La Plagne: schuif naar links voor de rest van Les Arcs.": "A green tick means open, a red cross means closed. Tap a lift or piste for details. The map is by Paradiski and has French buttons: \"Rechercher\" is search, \"Ouvert actuellement\" is open now, \"Remontées mécaniques\" are the lifts. Les Arcs is on the left of the map and La Plagne on the right: move left to see the rest of Les Arcs.",
+ "Liften per gebied": "Lifts by area",
+ "Elk vakje is een lift: gevuld is open, een kruis is dicht. Tik op een gebied voor de lijst eronder.": "Each square is a lift: filled is open, a cross is closed. Tap an area to see its list below.",
+ "Open pistes": "Open pistes",
+ "Bronnen": "Sources",
+ "Verse sneeuw en temperatuur, bij elk bezoek opnieuw opgehaald:": "Fresh snow and temperature, fetched on every visit:",
+ "(CC BY 4.0). Liften, pistes, lawinegevaar en gemeten sneeuwhoogte:": "(CC BY 4.0). Lifts, pistes, avalanche risk and measured snow depth:",
+ "bulletin van Les Arcs": "Les Arcs bulletin",
+ ". Live pistekaart:": ". Live piste map:",
+ ". Eerdere sneeuwhoogtes:": ". Earlier snow depths:",
+ "Dit is geen officiële app van Les Arcs. Controleer ter plaatse altijd de borden en het lawinebericht.": "This is not an official Les Arcs app. Always check the signs and the avalanche bulletin on site.",
+ "Berg": "Upper",
+ "Midden": "Middle",
+ "Dal": "Lower",
+ "Datum": "Date",
+ "Verse sneeuw": "Fresh snow",
+ "vandaag": "today",
+ "op": "on",
+ "van": "of",
+ "Dicht": "Closed",
+ "Open": "Open",
+ "gegevens laden…": "loading data…",
+ "in cm": "in cm",
+ "Alle liften zijn open.": "All lifts are open.",
+ "liften open": "lifts open",
+ "liften open op": "lifts open on",
+ "lawinegevaar": "avalanche risk",
+ "lawinegevaar onbekend": "avalanche risk unknown",
+ "nieuwe sneeuw verwacht": "new snow expected",
+ "nieuwe sneeuw verwacht t/m": "new snow expected through",
+ "verwachting niet beschikbaar": "forecast unavailable",
+ "groen": "green",
+ "blauw": "blue",
+ "rood": "red",
+ "zwart": "black",
+ "sneeuwhoogte en liften van": "snow depth and lifts as of",
+ "weer zojuist opgehaald": "weather just fetched",
+ "weer niet bijgewerkt": "weather not updated",
+ "Stand van": "As of",
+ "Overdag wordt dit ongeveer elk uur bijgewerkt.": "Updated about every hour during the day.",
+ "Let op: deze liftstatus is van": "Please note: this lift status is from",
+ "Bekijk de actuele status via de knop.": "Use the button for the current status.",
+ "De gegevens konden niet worden geladen. Ververs de pagina.": "The data could not be loaded. Refresh the page.",
+ "De weerdienst is nu niet bereikbaar. Dit zijn de laatst opgeslagen cijfers.": "The weather service cannot be reached right now. These are the last saved figures.",
+ "Berekend door weermodellen, op 2000 m. Lichte balken zijn verwacht.": "Calculated by weather models, at 2000 m. Lighter bars are forecast.",
+ "De lijnen tonen het maximum per dag, de tabel minimum en maximum. Berekend door weermodellen, dus geen thermometerstanden.": "The lines show the daily maximum, the table shows minimum and maximum. Calculated by weather models, so not thermometer readings.",
+ "Hoogte in cm. De verwachting is een eigen indicatie: de laatste meting plus de berekende verse sneeuw, zonder inzakken of smelten. In werkelijkheid valt het dus eerder lager uit. Metingen voor midden en dal zijn er vanaf 23 december; oudere cijfers gelden voor de top.": "Depth in cm. The forecast is our own estimate: the last measurement plus the calculated fresh snow, without settling or melting. In reality it is likely to be lower. Measurements for middle and lower start on 23 December; older figures are for the summit.",
+ "Hoogte in cm op de top (3226 m), winter 2025–2026, afgelezen uit de grafiek van Skipass.": "Depth in cm at the summit (3226 m), winter 2025–2026, read from the Skipass chart.",
+ "kabelspoor": "funicular",
+ "kabelbaan": "cable car",
+ "gondel": "gondola",
+ "stoeltjeslift": "chairlift",
+ "sleeplift": "drag lift",
+ "loopband": "magic carpet",
+ "touwlift": "rope tow",
+ "technische storing": "technical fault",
+ "te weinig sneeuw": "not enough snow",
+ "harde wind": "strong wind",
+ "gebied wordt veiliggesteld": "area being made safe",
+ "slecht weer": "bad weather",
+ "dicht voor vandaag": "closed for today",
+ "opening verwacht": "expected to open",
+ "buiten het seizoen": "out of season",
+ "alleen voor ervaren skiërs": "experienced skiers only",
+ "Sneeuwhoogte op berg, midden en dal": "Snow depth at upper, middle and lower levels",
+ "Maximumtemperatuur op berg, midden en dal": "Maximum temperature at upper, middle and lower levels",
+ "Live pistekaart van Paradiski": "Live piste map of Paradiski",
+ "Pistekaart bedienen": "Use the piste map"
+};
+let taal='nl';try{taal=localStorage.getItem('taal')==='en'?'en':'nl'}catch(e){}
+const T=s=>taal==='en'?EN[s]??s:s,loc=()=>taal==='en'?'en-GB':'nl-NL';
+const opm=s=>{if(taal!=='en'||!s)return s;const t=s.split(', ').map(p=>{const k=p[0].toLowerCase()+p.slice(1);return EN[k]??k.replace(/^pauze /,'break ').replace(/^verwacht open rond (.+) uur$/,'expected to open around $1')}).join(', ');return t[0].toUpperCase()+t.slice(1)};
+// vaste teksten: onthoud het Nederlands en wissel per tekstknoop
+const vast=[],attr=[];{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);for(let n;n=w.nextNode();){const k=n.nodeValue.trim();if(k&&EN[k]!=null&&!/^(SCRIPT|STYLE)$/.test(n.parentElement.tagName))vast.push([n,n.nodeValue,k])}
+ for(const e of document.querySelectorAll('[aria-label],iframe[title]'))for(const a of['aria-label','title']){const k=e.getAttribute(a);if(k&&EN[k]!=null)attr.push([e,a,k])}}
+const statisch=()=>{document.documentElement.lang=taal;for(const[n,o,k]of vast)n.nodeValue=o.replace(k,()=>T(k));for(const[e,a,k]of attr)e.setAttribute(a,T(k));for(const l of['nl','en'])$('l-'+l).setAttribute('aria-pressed',l===taal);for(const a of document.querySelectorAll('a[href*="lesarcs.com/"]'))a.href=a.href.replace(/\/(nl|en)\/webcams/,'/'+taal+'/webcams')};
+const dt=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},fd=(s,o={weekday:'short',day:'numeric',month:'short'})=>dt(s).toLocaleDateString(loc(),o),kort=s=>fd(s,{day:'numeric',month:'short'});
 const K=[['berg','Berg'],['midden','Midden'],['dal','Dal']],C={berg:'var(--berg)',midden:'var(--mid)',dal:'var(--dal)'};
 let D,seizoen='nu',keuze='dicht';
 const lijn=(id,rows,val,lo,hi,step,unit)=>{const s=$(id),W=s.clientWidth,H=+s.getAttribute('height'),l=38,r=62,t=14,b=28,X0=+dt(rows[0].d),X1=+dt(rows.at(-1).d),x=d=>l+(dt(d)-X0)/(X1-X0)*(W-l-r),y=v=>t+(hi-v)/(hi-lo)*(H-t-b);let o='';
@@ -57,23 +154,23 @@ const lijn=(id,rows,val,lo,hi,step,unit)=>{const s=$(id),W=s.clientWidth,H=+s.ge
  const ends=[];for(const[k,n]of K){const p=rows.filter(q=>val(q,k)!=null);if(!p.length)continue;const pt=q=>x(q.d).toFixed(1)+' '+y(val(q,k)).toFixed(1),h=p.filter(q=>!q.v),f=[h.at(-1),...p.filter(q=>q.v)].filter(Boolean);
   o+=`<path fill="none" stroke="${C[k]}" stroke-width="3" d="M${h.map(pt).join('L')}"/>`;if(f.length>1)o+=`<path fill="none" stroke="${C[k]}" stroke-width="3" stroke-dasharray="3 5" d="M${f.map(pt).join('L')}"/>`;
   o+=p.map(q=>`<circle cx="${x(q.d)}" cy="${y(val(q,k))}" r="3" fill="${C[k]}"/>`).join('');const e=p.at(-1);ends.push({k,n,Y:y(val(e,k))})}
- ends.sort((a,b)=>a.Y-b.Y);ends.forEach((e,i)=>{if(i)e.Y=Math.max(e.Y,ends[i-1].Y+16)});o+=ends.map(e=>`<text x="${W-r+7}" y="${e.Y+4}" style="fill:${C[e.k]};font-weight:600">${e.n}</text>`).join('');
+ ends.sort((a,b)=>a.Y-b.Y);ends.forEach((e,i)=>{if(i)e.Y=Math.max(e.Y,ends[i-1].Y+16)});o+=ends.map(e=>`<text x="${W-r+7}" y="${e.Y+4}" style="fill:${C[e.k]};font-weight:600">${T(e.n)}</text>`).join('');
  const a=rows[0].d,z=rows.at(-1).d;o+=`<text x="${l}" y="${H-6}">${kort(a)}</text><text x="${W-r}" y="${H-6}" text-anchor="end">${kort(z)}</text>`;const X=x(nu.d);if(nu.d!==z&&X-l>62&&W-r-X>62)o+=`<text x="${X}" y="${H-6}" text-anchor="middle">${kort(nu.d)}</text>`;
  s.innerHTML=o};
-const tab=(id,h,rows)=>$(id).innerHTML='<thead><tr>'+h.map(q=>`<th>${q}</th>`).join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody>';
+const tab=(id,h,rows)=>$(id).innerHTML='<thead><tr>'+h.map(q=>`<th>${T(q)}</th>`).join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody>';
 const cls=(q,a)=>q.v?'f':q===a.filter(z=>!z.v).at(-1)?'nu':'';
 const hoogte=()=>{const a=D.hoogte[seizoen];lijn('c1',a,(q,k)=>q[k],0,Math.ceil(Math.max(200,...a.flatMap(q=>[q.berg||0]))/100)*100,100);
- $('n1').textContent=seizoen==='nu'?'Hoogte in cm. De verwachting is een eigen indicatie: de laatste meting plus de berekende verse sneeuw, zonder inzakken of smelten. In werkelijkheid valt het dus eerder lager uit. Metingen voor midden en dal zijn er vanaf 23 december; oudere cijfers gelden voor de top.':'Hoogte in cm op de top (3226 m), winter 2025–2026, afgelezen uit de grafiek van Skipass.';
+ $('n1').textContent=T(seizoen==='nu'?'Hoogte in cm. De verwachting is een eigen indicatie: de laatste meting plus de berekende verse sneeuw, zonder inzakken of smelten. In werkelijkheid valt het dus eerder lager uit. Metingen voor midden en dal zijn er vanaf 23 december; oudere cijfers gelden voor de top.':'Hoogte in cm op de top (3226 m), winter 2025–2026, afgelezen uit de grafiek van Skipass.');
  tab('t1',['Datum','Berg','Midden','Dal'],a.map(q=>`<tr class="${seizoen==='nu'?cls(q,a):''}"><td>${kort(q.d)}</td>${K.map(([k])=>`<td>${nl(q[k])}</td>`).join('')}</tr>`));
  for(const k of['nu','vorig'])$('s-'+k).setAttribute('aria-pressed',k===seizoen)};
 const vers=()=>{const a=D.vers,s=$('c2'),W=s.clientWidth,H=240,m=Math.max(10,...a.map(q=>q.cm)),w=W/a.length;
- s.innerHTML=a.map((q,i)=>{const h=q.cm/m*165,X=i*w;return `<rect x="${X+w*.14}" y="${200-h}" width="${w*.72}" height="${Math.max(h,2)}" fill="var(--berg)" opacity="${q.v?.45:1}"/><text x="${X+w/2}" y="${193-h}" text-anchor="middle">${q.cm<1&&q.cm>0?'<1':nl(q.cm)}</text><text x="${X+w/2}" y="218" text-anchor="middle">${dt(q.d).getDate()}</text>`}).join('')+`<text x="0" y="237">december, in cm</text>`;
+ s.innerHTML=a.map((q,i)=>{const h=q.cm/m*165,X=i*w;return `<rect x="${X+w*.14}" y="${200-h}" width="${w*.72}" height="${Math.max(h,2)}" fill="var(--berg)" opacity="${q.v?.45:1}"/><text x="${X+w/2}" y="${193-h}" text-anchor="middle">${q.cm<1&&q.cm>0?'<1':nl(q.cm)}</text><text x="${X+w/2}" y="218" text-anchor="middle">${dt(q.d).getDate()}</text>`}).join('')+`<text x="0" y="237">${E(fd(a.at(-1).d,{month:'long'}))}, ${T('in cm')}</text>`;
  tab('t2',['Datum','Verse sneeuw'],a.map(q=>`<tr class="${cls(q,a)}"><td>${fd(q.d)}</td><td>${nl(q.cm)} cm</td></tr>`))};
 const mm=v=>!v?'–':v[0]===v[1]?nl(v[0])+'°':nl(v[0])+'° / '+nl(v[1])+'°';
 const temp=()=>{const a=D.temp;lijn('c3',a,(q,k)=>q[k]?.[1],-15,10,5);tab('t3',['Datum','Berg','Midden','Dal'],a.map(q=>`<tr class="${cls(q,a)}"><td>${kort(q.d)}</td>${K.map(([k])=>`<td>${mm(q[k])}</td>`).join('')}</tr>`))};
-const kaart=()=>{$('kaart').innerHTML=D.sectoren.map((s,i)=>`<button id="g-${i}" data-s="${i}" aria-pressed="${keuze===i}"><span>${E(s.naam)}</span><i aria-hidden="true">${s.liften.map(l=>`<u class="${l.open?'':'d'}"></u>`).join('')}</i><span>${s.liften.filter(l=>l.open).length} van ${s.liften.length}</span></button>`).join('')};
-const lijst=()=>{const S=D.sectoren,all=S.flatMap(s=>s.liften),n=all.filter(l=>!l.open).length;$('chips').innerHTML=[['dicht',`Dicht (${n})`],...S.map((s,i)=>[i,s.naam])].map(([k,t])=>`<button id="k-${k}" data-k="${k}" aria-pressed="${k===keuze}">${E(t)}</button>`).join('');
- const L=keuze==='dicht'?all.filter(l=>!l.open):S[keuze].liften;$('lijst').innerHTML=L.map(l=>`<li><span>${E(l.naam)}</span><span class="${l.open?'o':'x'}">${l.open?'Open':'Dicht'}</span><span class="m">${E(l.type)}${l.van!=null?`, ${+l.van}–${+l.tot} m`:''}${l.opm?'. '+E(l.opm):''}</span><span class="m">${E(l.uren)}</span></li>`).join('')||'<li>Alle liften zijn open.</li>'};
+const kaart=()=>{$('kaart').innerHTML=D.sectoren.map((s,i)=>`<button id="g-${i}" data-s="${i}" aria-pressed="${keuze===i}"><span>${E(s.naam)}</span><i aria-hidden="true">${s.liften.map(l=>`<u class="${l.open?'':'d'}"></u>`).join('')}</i><span>${s.liften.filter(l=>l.open).length} ${T('van')} ${s.liften.length}</span></button>`).join('')};
+const lijst=()=>{const S=D.sectoren,all=S.flatMap(s=>s.liften),n=all.filter(l=>!l.open).length;$('chips').innerHTML=[['dicht',`${T('Dicht')} (${n})`],...S.map((s,i)=>[i,s.naam])].map(([k,t])=>`<button id="k-${k}" data-k="${k}" aria-pressed="${k===keuze}">${E(t)}</button>`).join('');
+ const L=keuze==='dicht'?all.filter(l=>!l.open):S[keuze].liften;$('lijst').innerHTML=L.map(l=>`<li><span>${E(l.naam)}</span><span class="${l.open?'o':'x'}">${T(l.open?'Open':'Dicht')}</span><span class="m">${E(T(l.type))}${l.opm?'. '+E(opm(l.opm)):''}</span><span class="m">${E(l.uren)}</span></li>`).join('')||`<li>${T('Alle liften zijn open.')}</li>`};
 const kies=k=>{keuze=k==='dicht'?k:+k;kaart();lijst()};
 const teken=()=>{if(!D)return;hoogte();vers();temp()};
 const zet=v=>{$('slot').hidden=!v;$('vast').hidden=v};$('slot').onclick=()=>zet(false);$('vast').onclick=()=>zet(true);
@@ -86,14 +183,22 @@ const weer=async()=>{const u='https://api.open-meteo.com/v1/forecast?latitude=45
  const h=D.hoogte.nu.filter(z=>!z.v),l=h.at(-1),s={berg:l.berg,midden:l.midden,dal:l.dal};
  if(t[0]<=l.d)t.forEach((d,i)=>{if(d<=l.d)return;['berg','midden','dal'].forEach((k,j)=>{if(s[k]!=null)s[k]+=a[j].daily.snowfall_sum[i]||0});h.push({d,berg:R(s.berg),midden:R(s.midden),dal:R(s.dal),v:true})});D.hoogte.nu=h};
 const lees=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
-lees('https://raw.githubusercontent.com/snzt-terlet/tiaraski-2027/main/data.json').catch(()=>lees('data.json')).then(async j=>{D=j;let live=true;try{await weer()}catch(e){live=false;$('n2').textContent='De weerdienst is nu niet bereikbaar. Dit zijn de laatst opgeslagen cijfers.';$('n3').textContent=$('n2').textContent}const n=D.hoogte.nu.filter(q=>!q.v).at(-1),t=D.temp.filter(q=>!q.v).at(-1),all=D.sectoren.flatMap(s=>s.liften),u=new Date(D.bijgewerkt),oud=u.toDateString()!==new Date().toDateString();
- $('hb').textContent=nl(n.berg);$('hm').textContent=nl(n.midden);$('hd').textContent=nl(n.dal);$('tb').textContent='vandaag '+mm(t.berg);$('tm').textContent='vandaag '+mm(t.midden);$('td').textContent='vandaag '+mm(t.dal);
- if(!oud){$('lw').hidden=false;$('lw').textContent='Stand van '+u.toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'})+'. Overdag wordt dit ongeveer elk uur bijgewerkt.'}
- $('stand').textContent='Les Arcs · sneeuwhoogte en liften van '+u.toLocaleString('nl-NL',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Paris'})+(live?' · weer zojuist opgehaald':' · weer niet bijgewerkt');
- if(oud){$('lw').hidden=false;$('lw').textContent='Let op: deze liftstatus is van '+u.toLocaleDateString('nl-NL',{day:'numeric',month:'long'})+'. Bekijk de actuele status via de knop.'}
- if(!live&&oud){$('tb').textContent=mm(t.berg)+' op '+kort(t.d);$('tm').textContent=mm(t.midden)+' op '+kort(t.d);$('td').textContent=mm(t.dal)+' op '+kort(t.d)}
- $('kl').textContent=all.filter(l=>l.open).length+' / '+all.length;$('kv').textContent=D.vers.some(q=>q.v)?Math.round(D.vers.filter(q=>q.v).reduce((a,q)=>a+q.cm,0))+' cm':'–';$('ka').textContent=oud?'–':D.lawine==null?'–':D.lawine+' / 5';if(oud){$('kl').nextSibling.textContent='liften open op '+kort(n.d);$('ka').nextSibling.textContent='lawinegevaar onbekend'};
- $('kv').nextSibling.textContent=D.vers.some(q=>q.v)?'nieuwe sneeuw verwacht t/m '+kort(D.vers.at(-1).d):'verwachting niet beschikbaar';
- $('ps').innerHTML=[['groen','#1a9a4a'],['blauw','#2472d8'],['rood','#d8232a'],['zwart','var(--ink)']].map(([k,c])=>`<div style="border-color:${c}"><b>${+D.pistes[k][0]} / ${+D.pistes[k][1]}</b>${k}</div>`).join('');
- kaart();lijst();teken();const t0=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-t0>9e5)location.reload()});const ro=new ResizeObserver(teken);ro.observe($('c1'))}).catch(()=>{$('stand').textContent='De gegevens konden niet worden geladen. Ververs de pagina.'});
+let live=true;
+const toon=()=>{statisch();if(!D)return;
+ const n=D.hoogte.nu.filter(q=>!q.v).at(-1),t=D.temp.filter(q=>!q.v).at(-1),all=D.sectoren.flatMap(s=>s.liften),u=new Date(D.bijgewerkt),oud=u.toDateString()!==new Date().toDateString(),f=D.vers.filter(q=>q.v),P={timeZone:'Europe/Paris'},klok={hour:'2-digit',minute:'2-digit',...P},dag={day:'numeric',month:'long',...P};
+ $('hb').textContent=nl(n.berg);$('hm').textContent=nl(n.midden);$('hd').textContent=nl(n.dal);
+ for(const[i,k]of[['tb','berg'],['tm','midden'],['td','dal']])$(i).textContent=!live&&oud?mm(t[k])+' '+T('op')+' '+kort(t.d):T('vandaag')+' '+mm(t[k]);
+ $('stand').textContent='Les Arcs · '+T('sneeuwhoogte en liften van')+' '+u.toLocaleDateString(loc(),dag)+', '+u.toLocaleTimeString(loc(),klok)+' · '+T(live?'weer zojuist opgehaald':'weer niet bijgewerkt');
+ $('lw').hidden=false;$('lw').textContent=oud?T('Let op: deze liftstatus is van')+' '+u.toLocaleDateString(loc(),dag)+'. '+T('Bekijk de actuele status via de knop.'):T('Stand van')+' '+u.toLocaleTimeString(loc(),klok)+'. '+T('Overdag wordt dit ongeveer elk uur bijgewerkt.');
+ $('n2').textContent=T(live?'Berekend door weermodellen, op 2000 m. Lichte balken zijn verwacht.':'De weerdienst is nu niet bereikbaar. Dit zijn de laatst opgeslagen cijfers.');
+ $('n3').textContent=T(live?'De lijnen tonen het maximum per dag, de tabel minimum en maximum. Berekend door weermodellen, dus geen thermometerstanden.':'De weerdienst is nu niet bereikbaar. Dit zijn de laatst opgeslagen cijfers.');
+ $('kl').textContent=all.filter(l=>l.open).length+' / '+all.length;$('kl').nextSibling.textContent=oud?T('liften open op')+' '+kort(n.d):T('liften open');
+ $('ka').textContent=oud||D.lawine==null?'–':D.lawine+' / 5';$('ka').nextSibling.textContent=T(oud?'lawinegevaar onbekend':'lawinegevaar');
+ $('kv').textContent=f.length?Math.round(f.reduce((a,q)=>a+q.cm,0))+' cm':'–';$('kv').nextSibling.textContent=f.length?T('nieuwe sneeuw verwacht t/m')+' '+kort(f.at(-1).d):T('verwachting niet beschikbaar');
+ $('ps').innerHTML=[['groen','#1a9a4a'],['blauw','#2472d8'],['rood','#d8232a'],['zwart','var(--ink)']].map(([k,c])=>`<div style="border-color:${c}"><b>${+D.pistes[k][0]} / ${+D.pistes[k][1]}</b>${T(k)}</div>`).join('');
+ kaart();lijst();teken()};
+const kiesTaal=l=>{taal=l;try{localStorage.setItem('taal',l)}catch(e){}toon()};
+$('l-nl').onclick=()=>kiesTaal('nl');$('l-en').onclick=()=>kiesTaal('en');statisch();
+lees('https://raw.githubusercontent.com/snzt-terlet/tiaraski-2027/main/data.json').catch(()=>lees('data.json')).then(async j=>{D=j;try{await weer()}catch(e){live=false}
+ toon();const t0=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-t0>9e5)location.reload()});const ro=new ResizeObserver(teken);ro.observe($('c1'))}).catch(()=>{$('stand').textContent=T('De gegevens konden niet worden geladen. Ververs de pagina.')});
 }</script></body></html>

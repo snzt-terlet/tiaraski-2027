@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T15:15:00+01:00",
+ "bijgewerkt": "2026-12-24T19:55:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -346,20 +346,20 @@
  ],
  "pistes": {
   "groen": [
-   12,
-   14
+   0,
+   24
   ],
   "blauw": [
-   48,
-   49
+   0,
+   97
   ],
   "rood": [
-   31,
-   35
+   0,
+   66
   ],
   "zwart": [
-   10,
-   17
+   0,
+   28
   ]
  },
  "sectoren": [
@@ -370,29 +370,29 @@
      "naam": "Villaroger",
      "type": "gondel",
      "uren": "09:00–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Droset",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Rhonaz",
      "type": "sleeplift",
      "uren": "09:05–16:00",
-     "open": true,
-     "opm": "Pauze 12:30–13:30"
+     "open": false,
+     "opm": "Opening verwacht, pauze 12:30–13:30"
     },
     {
      "naam": "Azure",
      "type": "touwlift",
      "uren": "09:10–16:00",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -403,120 +403,120 @@
      "naam": "Aiguille Rouge",
      "type": "kabelbaan",
      "uren": "09:45–15:35",
-     "open": true,
-     "opm": "Alleen voor ervaren skiërs"
+     "open": false,
+     "opm": "Opening verwacht, alleen voor ervaren skiërs"
     },
     {
      "naam": "Varet",
      "type": "gondel",
      "uren": "09:15–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Arcabulle",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Pre St Esprit",
      "type": "stoeltjeslift",
      "uren": "09:00–16:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Bois de l'Ours",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Comborciere",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Marmottes",
      "type": "stoeltjeslift",
      "uren": "09:00–16:40",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Plagnettes",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Grand Col",
      "type": "stoeltjeslift",
      "uren": "09:30–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Lanchettes",
      "type": "stoeltjeslift",
      "uren": "09:05–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "St Jacques",
      "type": "stoeltjeslift",
      "uren": "09:05–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Lac des Combes",
      "type": "sleeplift",
      "uren": "08:45–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Rhodos",
      "type": "sleeplift",
      "uren": "08:45–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Eldorador",
      "type": "loopband",
      "uren": "09:00–16:45",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Eterlou",
      "type": "loopband",
      "uren": "09:20–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Flamme Olympique",
      "type": "loopband",
      "uren": "09:05–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Plan Vert",
      "type": "touwlift",
      "uren": "09:10–16:35",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Cabriolet",
@@ -541,36 +541,36 @@
      "naam": "Arpette",
      "type": "stoeltjeslift",
      "uren": "09:10–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Cachette",
      "type": "stoeltjeslift",
      "uren": "09:00–16:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Mont Blanc",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Clocheret",
      "type": "stoeltjeslift",
      "uren": "09:15–16:10",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Combettes",
      "type": "stoeltjeslift",
      "uren": "09:00–16:40",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Millerette",
@@ -583,15 +583,15 @@
      "naam": "Snowpark",
      "type": "sleeplift",
      "uren": "09:15–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Tommelet",
      "type": "sleeplift",
      "uren": "09:00–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Vezaille",
@@ -616,15 +616,15 @@
      "naam": "Transarc 1",
      "type": "gondel",
      "uren": "09:00–16:10",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Transarc 2",
      "type": "gondel",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Villards",
@@ -637,43 +637,43 @@
      "naam": "Carreley",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Vagere",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Charmettoger",
      "type": "stoeltjeslift",
      "uren": "09:00–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Jardin Alpin",
      "type": "stoeltjeslift",
      "uren": "08:45–16:05",
-     "open": true,
-     "opm": "Pauze 11:30–12:30"
+     "open": false,
+     "opm": "Opening verwacht, pauze 11:30–12:30"
     },
     {
      "naam": "1ere Glisse 1800",
      "type": "loopband",
      "uren": "10:15–16:30",
-     "open": true,
-     "opm": "Pauze 12:30–13:30"
+     "open": false,
+     "opm": "Opening verwacht, pauze 12:30–13:30"
     },
     {
      "naam": "1ers Virages 1800",
      "type": "touwlift",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -684,71 +684,71 @@
      "naam": "Televillage",
      "type": "gondel",
      "uren": "08:30–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Vallandry",
      "type": "gondel",
      "uren": "09:00–16:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Derby",
      "type": "stoeltjeslift",
      "uren": "09:15–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Grizzly",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Peisey",
      "type": "stoeltjeslift",
      "uren": "09:00–16:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "2300",
      "type": "stoeltjeslift",
      "uren": "09:15–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Parchey",
      "type": "stoeltjeslift",
      "uren": "08:50–16:15",
-     "open": true,
-     "opm": "Pauze 12:00–13:00"
+     "open": false,
+     "opm": "Opening verwacht, pauze 12:00–13:00"
     },
     {
      "naam": "1er Virages",
      "type": "sleeplift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Cabri",
      "type": "sleeplift",
      "uren": "09:15–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "1ere Glisse",
      "type": "loopband",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   }

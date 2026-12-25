@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T19:57:00+01:00",
+ "bijgewerkt": "2026-12-25T08:28:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -61,6 +61,13 @@
    },
    {
     "d": "2026-12-24",
+    "berg": 247,
+    "midden": 101,
+    "dal": 48,
+    "v": false
+   },
+   {
+    "d": "2026-12-25",
     "berg": 247,
     "midden": 101,
     "dal": 48,
@@ -342,12 +349,28 @@
     5
    ],
    "v": false
+  },
+  {
+   "d": "2026-12-25",
+   "berg": [
+    1,
+    5
+   ],
+   "midden": [
+    1,
+    5
+   ],
+   "dal": [
+    4,
+    9
+   ],
+   "v": false
   }
  ],
  "pistes": {
   "groen": [
    0,
-   24
+   26
   ],
   "blauw": [
    0,
@@ -522,8 +545,8 @@
      "naam": "Cabriolet",
      "type": "gondel",
      "uren": "08:30–23:30",
-     "open": true,
-     "opm": "Pauze 21:00–21:30"
+     "open": false,
+     "opm": "Opening verwacht, pauze 21:00–21:30"
     }
    ]
   },
@@ -533,7 +556,7 @@
     {
      "naam": "Funiculaire",
      "type": "kabelspoor",
-     "uren": "07:30–21:00",
+     "uren": "07:30–23:15",
      "open": true,
      "opm": ""
     },
@@ -609,8 +632,8 @@
      "naam": "Dahu",
      "type": "kabelbaan",
      "uren": "08:30–23:00",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Transarc 1",
@@ -629,9 +652,9 @@
     {
      "naam": "Villards",
      "type": "gondel",
-     "uren": "09:00–20:30",
-     "open": true,
-     "opm": ""
+     "uren": "09:00–19:30",
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Carreley",

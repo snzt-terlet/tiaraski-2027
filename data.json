@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-25T15:03:00+01:00",
+ "bijgewerkt": "2026-12-25T15:57:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -426,8 +426,8 @@
      "naam": "Aiguille Rouge",
      "type": "kabelbaan",
      "uren": "09:45–15:35",
-     "open": true,
-     "opm": "Alleen voor ervaren skiërs"
+     "open": false,
+     "opm": "Opening verwacht, alleen voor ervaren skiërs"
     },
     {
      "naam": "Varet",

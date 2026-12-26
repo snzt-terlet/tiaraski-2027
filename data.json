@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T16:50:00+01:00",
+ "bijgewerkt": "2026-12-26T17:51:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -392,20 +392,20 @@
  ],
  "pistes": {
   "groen": [
-   4,
-   14
+   0,
+   24
   ],
   "blauw": [
    0,
-   49
+   97
   ],
   "rood": [
    0,
-   38
+   68
   ],
   "zwart": [
    0,
-   23
+   28
   ]
  },
  "sectoren": [
@@ -499,7 +499,7 @@
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": ""
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Grand Col",

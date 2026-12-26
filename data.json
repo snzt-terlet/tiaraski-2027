@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T14:07:00+01:00",
+ "bijgewerkt": "2026-12-26T14:55:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -580,8 +580,8 @@
      "naam": "Funiculaire",
      "type": "kabelspoor",
      "uren": "07:30–23:00",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing, opening verwacht"
     },
     {
      "naam": "Arpette",

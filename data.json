@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T09:06:00+01:00",
+ "bijgewerkt": "2026-12-26T09:56:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -75,8 +75,8 @@
    },
    {
     "d": "2026-12-26",
-    "berg": 240,
-    "midden": 101,
+    "berg": 238,
+    "midden": 97,
     "dal": 48,
     "v": false
    }
@@ -392,20 +392,20 @@
  ],
  "pistes": {
   "groen": [
-   2,
+   10,
    14
   ],
   "blauw": [
-   32,
+   48,
    49
   ],
   "rood": [
-   17,
+   33,
    35
   ],
   "zwart": [
-   0,
-   18
+   9,
+   17
   ]
  },
  "sectoren": [
@@ -437,8 +437,8 @@
      "naam": "Azure",
      "type": "touwlift",
      "uren": "09:10–16:00",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     }
    ]
   },
@@ -449,15 +449,15 @@
      "naam": "Aiguille Rouge",
      "type": "kabelbaan",
      "uren": "09:45–15:35",
-     "open": false,
-     "opm": "Opening verwacht, alleen voor ervaren skiërs"
+     "open": true,
+     "opm": "Alleen voor ervaren skiërs"
     },
     {
      "naam": "Varet",
      "type": "gondel",
      "uren": "09:15–16:05",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Arcabulle",
@@ -505,8 +505,8 @@
      "naam": "Grand Col",
      "type": "stoeltjeslift",
      "uren": "09:30–16:05",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Lanchettes",
@@ -547,8 +547,8 @@
      "naam": "Eterlou",
      "type": "loopband",
      "uren": "09:20–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Flamme Olympique",
@@ -561,8 +561,8 @@
      "naam": "Plan Vert",
      "type": "touwlift",
      "uren": "09:10–16:35",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Cabriolet",
@@ -587,8 +587,8 @@
      "naam": "Arpette",
      "type": "stoeltjeslift",
      "uren": "09:10–16:20",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Cachette",
@@ -608,8 +608,8 @@
      "naam": "Clocheret",
      "type": "stoeltjeslift",
      "uren": "09:15–16:10",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Combettes",
@@ -629,8 +629,8 @@
      "naam": "Snowpark",
      "type": "sleeplift",
      "uren": "09:15–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Tommelet",
@@ -744,8 +744,8 @@
      "naam": "Derby",
      "type": "stoeltjeslift",
      "uren": "09:15–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Grizzly",
@@ -765,8 +765,8 @@
      "naam": "2300",
      "type": "stoeltjeslift",
      "uren": "09:15–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Parchey",
@@ -786,8 +786,8 @@
      "naam": "Cabri",
      "type": "sleeplift",
      "uren": "09:15–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "1ere Glisse",

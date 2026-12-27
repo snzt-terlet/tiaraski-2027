@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T10:54:00+01:00",
+ "bijgewerkt": "2026-12-27T11:51:00+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -514,8 +514,8 @@
      "naam": "Marmottes",
      "type": "stoeltjeslift",
      "uren": "09:00–16:40",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing, opening verwacht"
     },
     {
      "naam": "Plagnettes",

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T09:58:00+01:00",
+ "bijgewerkt": "2026-12-27T10:54:00+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -415,7 +415,7 @@
  ],
  "pistes": {
   "groen": [
-   10,
+   12,
    14
   ],
   "blauw": [
@@ -734,8 +734,8 @@
      "naam": "1ere Glisse 1800",
      "type": "loopband",
      "uren": "10:15–16:30",
-     "open": false,
-     "opm": "Opening verwacht, pauze 12:30–13:30"
+     "open": true,
+     "opm": "Pauze 12:30–13:30"
     },
     {
      "naam": "1ers Virages 1800",

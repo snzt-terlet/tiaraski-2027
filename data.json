@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T12:51:00+01:00",
+ "bijgewerkt": "2026-12-27T14:09:00+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -423,11 +423,11 @@
    49
   ],
   "rood": [
-   31,
+   33,
    35
   ],
   "zwart": [
-   7,
+   9,
    17
   ]
  },
@@ -472,7 +472,7 @@
      "naam": "Aiguille Rouge",
      "type": "kabelbaan",
      "uren": "09:45–15:35",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {

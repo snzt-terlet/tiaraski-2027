@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T17:51:00+01:00",
+ "bijgewerkt": "2026-12-28T08:48:00+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -82,6 +82,13 @@
    },
    {
     "d": "2026-12-27",
+    "berg": 230,
+    "midden": 96,
+    "dal": 48,
+    "v": false
+   },
+   {
+    "d": "2026-12-28",
     "berg": 230,
     "midden": 96,
     "dal": 48,
@@ -411,16 +418,32 @@
     2
    ],
    "v": false
+  },
+  {
+   "d": "2026-12-28",
+   "berg": [
+    -5,
+    -3
+   ],
+   "midden": [
+    -7,
+    -1
+   ],
+   "dal": [
+    -4,
+    1
+   ],
+   "v": false
   }
  ],
  "pistes": {
   "groen": [
    0,
-   24
+   26
   ],
   "blauw": [
    0,
-   97
+   95
   ],
   "rood": [
    0,
@@ -549,15 +572,15 @@
      "naam": "Lac des Combes",
      "type": "sleeplift",
      "uren": "08:45–16:15",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Rhodos",
      "type": "sleeplift",
      "uren": "08:45–16:20",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Eldorador",
@@ -699,8 +722,8 @@
      "naam": "Villards",
      "type": "gondel",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Carreley",
@@ -727,8 +750,8 @@
      "naam": "Jardin Alpin",
      "type": "stoeltjeslift",
      "uren": "08:45–16:05",
-     "open": false,
-     "opm": "Opening verwacht, pauze 11:30–12:30"
+     "open": true,
+     "opm": "Pauze 11:30–12:30"
     },
     {
      "naam": "1ere Glisse 1800",
@@ -741,8 +764,8 @@
      "naam": "1ers Virages 1800",
      "type": "touwlift",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   },

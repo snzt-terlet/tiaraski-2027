@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28T18:07:00+01:00",
+ "bijgewerkt": "2026-12-29T08:40:00+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -89,6 +89,13 @@
    },
    {
     "d": "2026-12-28",
+    "berg": 230,
+    "midden": 96,
+    "dal": 48,
+    "v": false
+   },
+   {
+    "d": "2026-12-29",
     "berg": 230,
     "midden": 96,
     "dal": 48,
@@ -434,12 +441,28 @@
     1
    ],
    "v": false
+  },
+  {
+   "d": "2026-12-29",
+   "berg": [
+    -2,
+    2
+   ],
+   "midden": [
+    -2,
+    2
+   ],
+   "dal": [
+    0,
+    5
+   ],
+   "v": false
   }
  ],
  "pistes": {
   "groen": [
    0,
-   24
+   26
   ],
   "blauw": [
    0,
@@ -447,11 +470,11 @@
   ],
   "rood": [
    0,
-   66
+   68
   ],
   "zwart": [
    0,
-   25
+   29
   ]
  },
  "sectoren": [
@@ -462,8 +485,8 @@
      "naam": "Villaroger",
      "type": "gondel",
      "uren": "09:00–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Droset",
@@ -476,15 +499,15 @@
      "naam": "Rhonaz",
      "type": "sleeplift",
      "uren": "09:05–16:00",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Azure",
      "type": "touwlift",
      "uren": "09:10–16:00",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -495,15 +518,15 @@
      "naam": "Aiguille Rouge",
      "type": "kabelbaan",
      "uren": "09:45–15:35",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Varet",
      "type": "gondel",
      "uren": "09:15–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Arcabulle",
@@ -536,7 +559,7 @@
     {
      "naam": "Marmottes",
      "type": "stoeltjeslift",
-     "uren": "09:00–16:40",
+     "uren": "09:00–18:15",
      "open": false,
      "opm": "Opening verwacht"
     },
@@ -551,29 +574,29 @@
      "naam": "Grand Col",
      "type": "stoeltjeslift",
      "uren": "09:30–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Lanchettes",
      "type": "stoeltjeslift",
      "uren": "09:05–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "St Jacques",
      "type": "stoeltjeslift",
      "uren": "09:05–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Lac des Combes",
      "type": "sleeplift",
      "uren": "08:45–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Rhodos",
@@ -654,8 +677,8 @@
      "naam": "Clocheret",
      "type": "stoeltjeslift",
      "uren": "09:15–16:10",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Combettes",
@@ -708,8 +731,8 @@
      "naam": "Transarc 1",
      "type": "gondel",
      "uren": "09:00–16:10",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Transarc 2",
@@ -722,8 +745,8 @@
      "naam": "Villards",
      "type": "gondel",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Carreley",
@@ -743,15 +766,15 @@
      "naam": "Charmettoger",
      "type": "stoeltjeslift",
      "uren": "09:00–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Jardin Alpin",
      "type": "stoeltjeslift",
      "uren": "08:45–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "1ere Glisse 1800",
@@ -764,8 +787,8 @@
      "naam": "1ers Virages 1800",
      "type": "touwlift",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -818,8 +841,8 @@
      "naam": "Parchey",
      "type": "stoeltjeslift",
      "uren": "08:50–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "1er Virages",

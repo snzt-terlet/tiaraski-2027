@@ -83,6 +83,18 @@ def lees(h):
     eis(sneeuw['berg'] is not None, 'geen sneeuwhoogte voor de berg gevonden')
     return stand, gebieden, pistes, sneeuw, temp, max(gevaar, default=None)
 
+def status(h):
+    """Per piste en lift, voor de routezoeker: 'gebied|soort|naam' -> '1 09:00–16:30' (open) of '0 ...' (dicht)"""
+    h = re.sub(r'\s+', ' ', h); nu, uit = None, {}
+    for stuk in re.split(r'(?=<div class="sector )|(?=<div class="col-lg-6 col-12 prl_group)', h):
+        s = re.match(r'<div class="sector [^>]*>([^<]*)<', stuk)
+        if s: nu = html.unescape(s[1]).strip()
+        if 'prl_group' not in stuk[:60] or nu not in GEBIED: continue
+        ty = re.search(r'image/type/([^"]+)\.svg', stuk); n = re.search(r'prl_name"> <div class="text">(.*?)</div> <div class="subtext">(.*?)</div>', stuk)
+        st = re.search(r'image/etats/([\w-]+)\.svg" class="image_status"', stuk)
+        if ty and n and st: uit[f'{nu}|{ty[1]}|{html.unescape(n[1]).strip()}'] = f"{int(st[1] == 'O')} {'–'.join(re.findall(r'[0-9]+:[0-9]+', n[2])[:2])}".strip()
+    return uit
+
 def ophalen():
     if len(sys.argv) > 1: return pathlib.Path(sys.argv[1]).read_text(encoding='utf-8')
     v = urllib.request.Request(URL, headers={'User-Agent': 'tiaraski-2027 (+https://github.com/snzt-terlet/tiaraski-2027)'})
@@ -92,7 +104,7 @@ def ophalen():
 # vorige stand staan. Pas als die ouder is dan een dag geldt de run als mislukt (en mailt GitHub).
 for poging in range(3):
     if poging: time.sleep(30)
-    try: stand, gebieden, pistes, sneeuw, temp, lawine = lees(ophalen()); break
+    try: stand, gebieden, pistes, sneeuw, temp, lawine = lees(h := ophalen()); break
     except (Onvolledig, OSError) as e: fout = e; print(f'Poging {poging + 1}: {e}')
 else:
     vorige = datetime.datetime.fromisoformat(json.loads(P.read_text(encoding='utf-8'))['bijgewerkt'])
@@ -102,6 +114,7 @@ else:
 D = json.loads(P.read_text(encoding='utf-8')); dag = stand.date().isoformat()
 D['hoogte']['nu'] = [r for r in D['hoogte']['nu'] if not r['v'] and r['d'] < dag] + [dict(d=dag, **sneeuw, v=False)]
 D['temp'] = [r for r in D['temp'] if r['d'] < dag][-13:] + [dict(d=dag, **temp, v=False)]
+D['status'] = status(h)
 D.update(bijgewerkt=stand.isoformat(timespec='seconds'), lawine=lawine, pistes=pistes, sectoren=[dict(naam=nl, liften=gebieden[fr]) for fr, nl in GEBIED.items()])
 P.write_text(json.dumps(D, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 L = [l for s in D['sectoren'] for l in s['liften']]

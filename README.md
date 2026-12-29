@@ -7,3 +7,7 @@ De site is er in het Nederlands en Engels. De Engelse teksten staan in `EN` in `
 - **Bij elk bezoek opgehaald:** temperatuur en verse sneeuw, van Open-Meteo (gratis voor niet-commercieel gebruik).
 - **Overdag elk uur bijgewerkt:** sneeuwhoogte, liften, pistes en lawinegevaar in `data.json`, door `.github/workflows/stand.yml` met `bijwerken.py`. Kloppen de aantallen niet, dan verandert er niets en stuurt GitHub een foutmelding.
 - De taak loopt van december tot en met april. Na 60 dagen zonder activiteit zet GitHub hem uit; zet hem dan aan het begin van het seizoen weer aan onder **Actions**.
+
+## Route naar huis
+
+`route.html` zoekt de snelste route over open pistes en liften van heel Paradiski. `netwerk.json` en `route.js` zijn gelijk aan die in `familie-naardesneeuw`; daar staat ook het script waarmee het netwerk is gemaakt (OpenStreetMap, © OpenStreetMap-bijdragers, ODbL). De status van Les Arcs staat in `data.json`, die van La Plagne komt uit de `data.json` van `familie-naardesneeuw`. De plek van het huisje wordt alleen in de eigen browser bewaard.

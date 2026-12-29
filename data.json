@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-29T10:12:00+01:00",
+ "bijgewerkt": "2026-12-29T11:06:00+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -461,7 +461,7 @@
  ],
  "pistes": {
   "groen": [
-   10,
+   12,
    14
   ],
   "blauw": [
@@ -780,8 +780,8 @@
      "naam": "1ere Glisse 1800",
      "type": "loopband",
      "uren": "10:15–16:30",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "1ers Virages 1800",
@@ -848,8 +848,8 @@
      "naam": "1er Virages",
      "type": "sleeplift",
      "uren": "09:05–16:20",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Cabri",

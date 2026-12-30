@@ -11,3 +11,5 @@ De site is er in het Nederlands en Engels. De Engelse teksten staan in `EN` in `
 ## Route naar huis
 
 `route.html` zoekt de snelste route over open pistes en liften van heel Paradiski. `netwerk.json` en `route.js` zijn gelijk aan die in `familie-naardesneeuw`; daar staat ook het script waarmee het netwerk is gemaakt (OpenStreetMap, © OpenStreetMap-bijdragers, ODbL). De status van Les Arcs staat in `data.json`, die van La Plagne komt uit de `data.json` van `familie-naardesneeuw`. De plek van het huisje wordt alleen in de eigen browser bewaard.
+
+`plekken.json` bevat restaurants, wc’s en picknickplekken binnen 250 m van de pistes (OpenStreetMap, gemaakt met `plekken_maken.py` in `familie-naardesneeuw`). De snelheden van de Technische en de Snelle groep staan bovenin `route.js` (`TEMPO`).

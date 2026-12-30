@@ -2,8 +2,9 @@
 (function (g) {
 const M = 111195, C = Math.cos(45.5 * Math.PI / 180);
 const afst = (a, b) => Math.hypot((a[0] - b[0]) * M, (a[1] - b[1]) * M * C);
-const SNEL = [4.5, 6, 6.5, 5];                       // m/s hemelsbreed over de piste: groen, blauw, rood, zwart (rustig tempo)
-const LOOP = 0.9, WACHT = { gondel: 300, kabelbaan: 360, kabelspoor: 600, stoeltjeslift: 240, sleeplift: 150, loopband: 60 };
+// gemiddelde snelheid over de piste in m/s (groen, blauw, rood, zwart), korte stops meegerekend, en loopsnelheid op skischoenen
+const TEMPO = { technisch: { ski: [3.3, 4, 3.6, 2.5], loop: 0.9 }, snel: { ski: [6.5, 8.5, 8.5, 7], loop: 1.2 } };
+const WACHT = { gondel: 300, kabelbaan: 360, kabelspoor: 600, stoeltjeslift: 240, sleeplift: 150, loopband: 60 };
 function maak(N) {
   const uit = N.p.map(() => []), zet = (a, b, s, i, m) => uit[a].push({ b, s, i, m });
   N.pistes.forEach((p, i) => { const n = p[4];
@@ -17,6 +18,7 @@ function maak(N) {
 const min = t => { const [u, m] = t.split(':'); return +u * 60 + +m; };
 // opties: van [lat,lon], naar [lat,lon], kleur 0-3, status {id:[open,'09:00–16:30']}, nu (minuten sinds middernacht), alles (negeer open/dicht)
 function zoek(N, o) {
+  const { ski: SNEL, loop: LOOP } = TEMPO[o.groep] || TEMPO.technisch;
   const st = id => (o.status || {})[id], open = ids => o.alles || ids.every(i => st(i) && st(i)[0]);
   // Les Arcs-sleutels bevatten een |; staat een piste niet (meer) in de lijst, dan is de status onbekend
   const heeft = { a: false, p: false }; for (const k in o.status || {}) heeft[k.includes('|') ? 'a' : 'p'] = true;
@@ -42,7 +44,7 @@ function zoek(N, o) {
   const lim = Math.max(60, S[0][0] + 60);
   for (const [d, i] of S) { if (d > lim) break; T[i] = d * 1.4 / LOOP * (d < 40 ? .3 : 1); V[i] = null; duw(T[i], i); }
   // directe wandeling als je al vlakbij bent
-  const recht = afst(o.van, o.naar); if (recht < 600) { T[eind] = recht * 1.3 / LOOP; V[eind] = { van: -1 }; duw(T[eind], eind); }
+  const recht = afst(o.van, o.naar); const klim = hoogH - N.p[S[0][1]][2]; if (recht < 600 && Math.abs(klim) < 150) { T[eind] = recht * 1.3 / LOOP + Math.max(0, klim) * 6; V[eind] = { van: -1 }; duw(T[eind], eind); }
   const klaar = new Uint8Array(nn + 1), nu = o.nu == null ? 0 : o.nu;
   while (h.length) { const [k, n] = pak(); if (klaar[n]) continue; klaar[n] = 1; if (n === eind) break;
     const w = (b, t, e) => { if (t < T[b]) { T[b] = t; V[b] = { van: n, e }; duw(t, b); } };

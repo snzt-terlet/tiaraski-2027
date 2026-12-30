@@ -33,18 +33,20 @@ function zoek(N, o) {
   const duw = (k, n) => { let i = h.length; h.push([k, n]); while (i) { const q = (i - 1) >> 1; if (h[q][0] <= h[i][0]) break; [h[q], h[i]] = [h[i], h[q]]; i = q; } };
   const pak = () => { const r = h[0], x = h.pop(); if (h.length) { h[0] = x; let i = 0; for (;;) { let c = 2 * i + 1; if (c >= h.length) break; if (c + 1 < h.length && h[c + 1][0] < h[c][0]) c++; if (h[i][0] <= h[c][0]) break; [h[c], h[i]] = [h[i], h[c]]; i = c; } } return r; };
   // huis: laatste stuk lopen, hoogstens 1,2 km vanaf het dichtstbijzijnde punt van het netwerk
-  const naar = new Map(); let hoogH = null, best = 1e9;
-  N.p.forEach((p, i) => { const d = afst(p, o.naar); if (d < best) { best = d; hoogH = p[2]; } });
-  const loopMax = Math.max(500, Math.min(1500, best + 700));
+  const bij = p0 => { const naar = new Map(); let hoogH = null, best = 1e9;
+    N.p.forEach(p => { const d = afst(p, p0); if (d < best) { best = d; hoogH = p[2]; } });
+    const loopMax = Math.max(500, Math.min(1500, best + 700));
+    if (best <= 1500) N.p.forEach((p, i) => { const d = afst(p, p0); if (d <= loopMax && Math.abs(p[2] - hoogH) < 150) naar.set(i, d * 1.3 / LOOP + Math.max(0, hoogH - p[2]) * 6); });
+    return { naar, hoogH, best }; };
+  const { naar, hoogH, best } = o.doelen ? { naar: new Map(), hoogH: 0, best: 0 } : bij(o.naar);
   if (best > 1500) return { fout: 'huisver' };
-  N.p.forEach((p, i) => { const d = afst(p, o.naar); if (d <= loopMax && Math.abs(p[2] - hoogH) < 150) naar.set(i, d * 1.3 / LOOP + Math.max(0, hoogH - p[2]) * 6); });
   // start: de dichtstbijzijnde pistes en liftstations
   const S = N.p.map((p, i) => [afst(p, o.van), i]).filter(q => N.uit[q[1]].length || naar.has(q[1])).sort((a, b) => a[0] - b[0]);
   if (!S.length || S[0][0] > 1500) return { fout: 'startver', afstand: S.length ? S[0][0] : 1e9 };
   const lim = Math.max(60, S[0][0] + 60);
   for (const [d, i] of S) { if (d > lim) break; T[i] = d * 1.4 / LOOP * (d < 40 ? .3 : 1); V[i] = null; duw(T[i], i); }
   // directe wandeling als je al vlakbij bent
-  const recht = afst(o.van, o.naar); const klim = hoogH - N.p[S[0][1]][2]; if (recht < 600 && Math.abs(klim) < 150) { T[eind] = recht * 1.3 / LOOP + Math.max(0, klim) * 6; V[eind] = { van: -1 }; duw(T[eind], eind); }
+  const recht = o.doelen ? 1e9 : afst(o.van, o.naar); const klim = hoogH - N.p[S[0][1]][2]; if (recht < 600 && Math.abs(klim) < 150) { T[eind] = recht * 1.3 / LOOP + Math.max(0, klim) * 6; V[eind] = { van: -1 }; duw(T[eind], eind); }
   const klaar = new Uint8Array(nn + 1), nu = o.nu == null ? 0 : o.nu;
   while (h.length) { const [k, n] = pak(); if (klaar[n]) continue; klaar[n] = 1; if (n === eind) break;
     const w = (b, t, e) => { if (t < T[b]) { T[b] = t; V[b] = { van: n, e }; duw(t, b); } };
@@ -57,6 +59,13 @@ function zoek(N, o) {
       else { if (!Lk[e.i]) continue; const m = nu + k / 60, W = WACHT[N.liften[e.i][1]] || 240;
         if (!o.alles && (m > sluit[e.i] || m < opent[e.i] - 10)) continue; t = W + N.liften[e.i][3] + (e.s === 'd' ? 600 : 0); }
       w(e.b, k + t, e); } }
+  // veel doelen tegelijk: per doel de reistijd in seconden en of er een lift of piste in zit
+  if (o.doelen) { const mem = new Map(), hoe = n => { const pad = []; let q = n; while (V[q] && !mem.has(q)) { pad.push(q); q = V[q].van; }
+      let w = mem.get(q) || 0; for (const x of pad.reverse()) { const s = V[x].e.s; w |= s === 'p' ? 1 : s === 'w' ? 0 : 2; mem.set(x, w); } return w; };
+    return o.doelen.map(p0 => { const b = bij(p0), dh = b.hoogH - N.p[S[0][1]][2], rd = afst(o.van, p0); let t = Infinity, n = -1;
+      if (rd < 600 && Math.abs(dh) < 150) t = rd * 1.3 / LOOP + Math.max(0, dh) * 6;
+      for (const [i, w] of b.naar) if (T[i] + w < t) { t = T[i] + w; n = i; }
+      return isFinite(t) ? { sec: t, hoe: n < 0 ? 0 : hoe(n) } : null; }); }
   if (!isFinite(T[eind])) return { fout: 'geen' };
   // terugvolgen en samenvatten per piste of lift
   let n = eind; const pad = []; while (V[n]) { pad.push([V[n].van, n, V[n].e, T[n] - (V[n].van < 0 ? 0 : T[V[n].van])]); n = V[n].van; if (n < 0) break; } pad.reverse();

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-30T10:05:00+01:00",
+ "bijgewerkt": "2026-12-30T11:01:00+01:00",
  "lawine": 2,
  "hoogte": {
   "nu": [
@@ -484,7 +484,7 @@
  ],
  "pistes": {
   "groen": [
-   10,
+   12,
    14
   ],
   "blauw": [
@@ -803,8 +803,8 @@
      "naam": "1ere Glisse 1800",
      "type": "loopband",
      "uren": "10:15–16:30",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "1ers Virages 1800",
@@ -931,9 +931,9 @@
   "ARC 1800|TSD|VAGERE.": "1 09:00–16:25",
   "ARC 1800|TS|CHARMETTOGER.": "1 09:00–16:15",
   "ARC 1800|TS|JARDIN ALPIN": "1 08:45–16:05",
-  "ARC 1800|TR|1ere GLISSE 1800": "0 10:15–16:30",
+  "ARC 1800|TR|1ere GLISSE 1800": "1 10:15–16:30",
   "ARC 1800|TLC|1ers VIRAGES 1800": "1 09:00–19:30",
-  "ARC 1800|A-V|1ERE GLISSE 1800": "0 10:15–17:00",
+  "ARC 1800|A-V|1ERE GLISSE 1800": "1 10:15–17:00",
   "ARC 1800|A-V|1ERS VIRAGES 1800": "1 09:15–17:10",
   "ARC 1800|A-V|Piste des Minis": "1 09:00–20:00",
   "ARC 1800|A-B|ARPETTE 2": "1 09:10–16:50",

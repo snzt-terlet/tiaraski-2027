@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T12:56:00+01:00",
+ "bijgewerkt": "2026-12-31T14:15:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -930,7 +930,7 @@
   "ARC 1600|A-V|VEZAILLE": "0 09:15–17:10",
   "ARC 1600|A-B|ARPETTE 1": "1 09:00–17:00",
   "ARC 1600|A-B|BELVEDERE 3": "1 09:00–16:55",
-  "ARC 1600|A-B|BELVEDERE 4": "1 09:00–16:55",
+  "ARC 1600|A-B|BELVEDERE 4": "0 09:00–16:55",
   "ARC 1600|A-B|BOIS DE SAULE": "0 09:00–17:00",
   "ARC 1600|A-B|CLAPET": "0 09:15–16:40",
   "ARC 1600|A-B|COMBETTES": "1 09:00–17:10",

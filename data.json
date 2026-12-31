@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T17:01:00+01:00",
+ "bijgewerkt": "2026-12-31T18:04:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -508,11 +508,11 @@
  "pistes": {
   "groen": [
    0,
-   18
+   24
   ],
   "blauw": [
    0,
-   88
+   96
   ],
   "rood": [
    0,
@@ -539,7 +539,7 @@
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Rhonaz",
@@ -565,21 +565,21 @@
      "type": "kabelbaan",
      "uren": "09:45–15:35",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Varet",
      "type": "gondel",
      "uren": "09:15–16:05",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Arcabulle",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Pre St Esprit",
@@ -593,14 +593,14 @@
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Comborciere",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Marmottes",
@@ -614,21 +614,21 @@
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Grand Col",
      "type": "stoeltjeslift",
      "uren": "09:30–16:05",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Lanchettes",
      "type": "stoeltjeslift",
      "uren": "09:05–16:15",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "St Jacques",
@@ -703,7 +703,7 @@
      "type": "stoeltjeslift",
      "uren": "09:10–16:20",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Cachette",
@@ -724,7 +724,7 @@
      "type": "stoeltjeslift",
      "uren": "09:15–16:10",
      "open": false,
-     "opm": "Harde wind, opening verwacht"
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Combettes",
@@ -785,7 +785,7 @@
      "type": "gondel",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": ""
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Villards",
@@ -926,14 +926,14 @@
   "ARC 1600|TK|TOMMELET": "0 09:00–16:20",
   "ARC 1600|TK|VEZAILLE": "0 09:15–16:20",
   "ARC 1600|A-V|JARDIN MILLERETTE": "0 09:00–17:00",
-  "ARC 1600|A-V|PISTE DES ANIMAUX": "1 09:00–17:10",
+  "ARC 1600|A-V|PISTE DES ANIMAUX": "0 09:00–17:10",
   "ARC 1600|A-V|VEZAILLE": "0 09:15–17:10",
   "ARC 1600|A-B|ARPETTE 1": "0 09:00–17:00",
   "ARC 1600|A-B|BELVEDERE 3": "0 09:00–16:55",
   "ARC 1600|A-B|BELVEDERE 4": "0 09:00–16:55",
   "ARC 1600|A-B|BOIS DE SAULE": "0 09:00–17:00",
   "ARC 1600|A-B|CLAPET": "0 09:15–16:40",
-  "ARC 1600|A-B|COMBETTES": "1 09:00–17:10",
+  "ARC 1600|A-B|COMBETTES": "0 09:00–17:10",
   "ARC 1600|A-B|GOLLET": "0 09:00–17:00",
   "ARC 1600|A-B|LUTINS": "0 09:00–17:00",
   "ARC 1600|A-B|MONT BLANC": "0 09:00–16:55",
@@ -957,7 +957,7 @@
   "ARC 1800|TR|1ere GLISSE 1800": "0 10:15–16:30",
   "ARC 1800|TLC|1ers VIRAGES 1800": "1 09:00–19:30",
   "ARC 1800|A-V|1ERE GLISSE 1800": "0 10:15–17:00",
-  "ARC 1800|A-V|1ERS VIRAGES 1800": "1 09:15–17:10",
+  "ARC 1800|A-V|1ERS VIRAGES 1800": "0 09:15–17:10",
   "ARC 1800|A-V|Piste des Minis": "1 09:00–21:00",
   "ARC 1800|A-B|ARPETTE 2": "0 09:10–16:50",
   "ARC 1800|A-B|ARPETTE 3": "0 09:10–16:50",
@@ -999,7 +999,7 @@
   "ARC 2000|TB|CABRIOLET": "1 08:30–23:30",
   "ARC 2000|A-V|1ERE GLISSE 2000": "0 09:00–16:45",
   "ARC 2000|A-V|1ERS VIRAGES (BAS KL)": "0 09:05–16:45",
-  "ARC 2000|A-V|CHALETS": "1 09:05–17:10",
+  "ARC 2000|A-V|CHALETS": "0 09:05–17:10",
   "ARC 2000|A-V|ST JACQUES": "0 09:05–16:45",
   "ARC 2000|A-B|BOSSE DE LA FLAMME": "0 09:05–16:55",
   "ARC 2000|A-B|COL DE LA CHAL": "0 09:05–16:50",
@@ -1008,12 +1008,12 @@
   "ARC 2000|A-B|LAC DES COMBES": "0 08:45–16:45",
   "ARC 2000|A-B|MARAIS": "0 09:05–16:45",
   "ARC 2000|A-B|MARMOTTES": "0 08:55–16:55",
-  "ARC 2000|A-B|PISTE À STEF": "1 08:55–17:10",
+  "ARC 2000|A-B|PISTE À STEF": "0 08:55–17:10",
   "ARC 2000|A-B|PLAN": "0 09:05–16:50",
   "ARC 2000|A-B|PLAN DES EAUX": "0 09:05–16:50",
   "ARC 2000|A-B|PLAN VERT": "0 09:05–16:50",
   "ARC 2000|A-B|RESERVOIR": "0 09:05–16:45",
-  "ARC 2000|A-B|VALLEE DE L'ARC 1": "1 08:55–17:10",
+  "ARC 2000|A-B|VALLEE DE L'ARC 1": "0 08:55–17:10",
   "ARC 2000|A-B|VALLEE DE L'ARC 2": "0 09:05–16:50",
   "ARC 2000|A-B|VALLEE DE L'ARC 3": "0 09:05–16:50",
   "ARC 2000|A-B|VALLEE DE L'ARC 4": "0 09:15–16:35",
@@ -1079,7 +1079,7 @@
   "VILLAROGER|A-V|1ERE GLISSE VILLAROGER": "0 09:10–16:35",
   "VILLAROGER|A-B|LES LYS": "0 09:00–16:35",
   "VILLAROGER|A-B|RHONAZ": "0 09:00–16:35",
-  "VILLAROGER|A-B|VILLAROGER": "1 09:15–17:30",
+  "VILLAROGER|A-B|VILLAROGER": "0 09:15–17:30",
   "VILLAROGER|A-R|AIGUILLE ROUGE.": "0 09:05–16:45",
   "VILLAROGER|A-R|SOLLIERES": "0 09:00–16:35",
   "VILLAROGER|A-N|SOLLIET": "0 09:00–16:35"

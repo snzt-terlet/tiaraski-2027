@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T15:13:00+01:00",
+ "bijgewerkt": "2026-12-31T16:04:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -511,7 +511,7 @@
    14
   ],
   "blauw": [
-   31,
+   30,
    49
   ],
   "rood": [
@@ -531,8 +531,8 @@
      "naam": "Villaroger",
      "type": "gondel",
      "uren": "09:00–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Droset",
@@ -545,15 +545,15 @@
      "naam": "Rhonaz",
      "type": "sleeplift",
      "uren": "09:05–16:00",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Azure",
      "type": "touwlift",
      "uren": "09:10–16:00",
      "open": false,
-     "opm": ""
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -565,14 +565,14 @@
      "type": "kabelbaan",
      "uren": "09:45–15:35",
      "open": false,
-     "opm": "Harde wind"
+     "opm": "Harde wind, opening verwacht"
     },
     {
      "naam": "Varet",
      "type": "gondel",
      "uren": "09:15–16:05",
      "open": false,
-     "opm": "Harde wind"
+     "opm": "Harde wind, opening verwacht"
     },
     {
      "naam": "Arcabulle",
@@ -621,7 +621,7 @@
      "type": "stoeltjeslift",
      "uren": "09:30–16:05",
      "open": false,
-     "opm": "Harde wind"
+     "opm": "Harde wind, opening verwacht"
     },
     {
      "naam": "Lanchettes",
@@ -819,8 +819,8 @@
      "naam": "Jardin Alpin",
      "type": "stoeltjeslift",
      "uren": "08:45–16:05",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "1ere Glisse 1800",
@@ -953,7 +953,7 @@
   "ARC 1800|TSD|CARRELEY.": "1 09:05–16:20",
   "ARC 1800|TSD|VAGERE.": "1 09:00–16:25",
   "ARC 1800|TS|CHARMETTOGER.": "1 09:00–16:15",
-  "ARC 1800|TS|JARDIN ALPIN": "1 08:45–16:05",
+  "ARC 1800|TS|JARDIN ALPIN": "0 08:45–16:05",
   "ARC 1800|TR|1ere GLISSE 1800": "1 10:15–16:30",
   "ARC 1800|TLC|1ers VIRAGES 1800": "1 09:00–19:30",
   "ARC 1800|A-V|1ERE GLISSE 1800": "1 10:15–17:00",
@@ -1072,9 +1072,9 @@
   "PEISEY-VALLANDRY|A-R|PERDRIX": "1 09:15–16:55",
   "PEISEY-VALLANDRY|A-N|BOSSES": "1 09:15–16:55",
   "PEISEY-VALLANDRY|A-N|ECUREUILS": "1 09:00–17:00",
-  "VILLAROGER|TC|VILLAROGER.": "1 09:00–16:05",
+  "VILLAROGER|TC|VILLAROGER.": "0 09:00–16:05",
   "VILLAROGER|TS|DROSET.": "0 09:05–16:20",
-  "VILLAROGER|TK|RHONAZ.": "1 09:05–16:00",
+  "VILLAROGER|TK|RHONAZ.": "0 09:05–16:00",
   "VILLAROGER|TLC|AZURE": "0 09:10–16:00",
   "VILLAROGER|A-V|1ERE GLISSE VILLAROGER": "1 09:10–16:35",
   "VILLAROGER|A-B|LES LYS": "1 09:00–16:35",

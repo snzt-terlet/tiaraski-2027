@@ -1,6 +1,6 @@
 {
- "bijgewerkt": "2026-12-30T18:01:00+01:00",
- "lawine": 2,
+ "bijgewerkt": "2026-12-31T08:33:00+01:00",
+ "lawine": 3,
  "hoogte": {
   "nu": [
    {
@@ -103,6 +103,13 @@
    },
    {
     "d": "2026-12-30",
+    "berg": 230,
+    "midden": 92,
+    "dal": 48,
+    "v": false
+   },
+   {
+    "d": "2026-12-31",
     "berg": 230,
     "midden": 92,
     "dal": 48,
@@ -480,24 +487,40 @@
     5
    ],
    "v": false
+  },
+  {
+   "d": "2026-12-31",
+   "berg": [
+    -4,
+    -1
+   ],
+   "midden": [
+    -4,
+    -1
+   ],
+   "dal": [
+    2,
+    3
+   ],
+   "v": false
   }
  ],
  "pistes": {
   "groen": [
    0,
-   24
+   26
   ],
   "blauw": [
    0,
-   97
+   96
   ],
   "rood": [
    0,
-   68
+   65
   ],
   "zwart": [
    0,
-   29
+   25
   ]
  },
  "sectoren": [
@@ -549,7 +572,7 @@
      "type": "gondel",
      "uren": "09:15–16:05",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Arcabulle",
@@ -598,7 +621,7 @@
      "type": "stoeltjeslift",
      "uren": "09:30–16:05",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Lanchettes",
@@ -767,9 +790,9 @@
     {
      "naam": "Villards",
      "type": "gondel",
-     "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "uren": "09:00–20:30",
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Carreley",
@@ -810,8 +833,8 @@
      "naam": "1ers Virages 1800",
      "type": "touwlift",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -926,16 +949,16 @@
   "ARC 1800|TPH|DAHU": "1 08:30–23:00",
   "ARC 1800|TC|TRANSARC 1": "0 09:00–16:10",
   "ARC 1800|TC|TRANSARC 2": "0 09:05–16:20",
-  "ARC 1800|TC|VILLARDS": "1 09:00–19:30",
+  "ARC 1800|TC|VILLARDS": "0 09:00–20:30",
   "ARC 1800|TSD|CARRELEY.": "0 09:05–16:20",
   "ARC 1800|TSD|VAGERE.": "0 09:00–16:25",
   "ARC 1800|TS|CHARMETTOGER.": "0 09:00–16:15",
   "ARC 1800|TS|JARDIN ALPIN": "0 08:45–16:05",
   "ARC 1800|TR|1ere GLISSE 1800": "0 10:15–16:30",
-  "ARC 1800|TLC|1ers VIRAGES 1800": "1 09:00–19:30",
+  "ARC 1800|TLC|1ers VIRAGES 1800": "0 09:00–19:30",
   "ARC 1800|A-V|1ERE GLISSE 1800": "0 10:15–17:00",
   "ARC 1800|A-V|1ERS VIRAGES 1800": "0 09:15–17:10",
-  "ARC 1800|A-V|Piste des Minis": "1 09:00–20:00",
+  "ARC 1800|A-V|Piste des Minis": "0 09:00–21:00",
   "ARC 1800|A-B|ARPETTE 2": "0 09:10–16:50",
   "ARC 1800|A-B|ARPETTE 3": "0 09:10–16:50",
   "ARC 1800|A-B|BELVEDERE 2": "0 09:00–17:00",

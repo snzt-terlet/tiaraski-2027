@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T11:02:00+01:00",
+ "bijgewerkt": "2027-01-01T11:59:00+01:00",
  "lawine": 3,
  "hoogte": {
   "nu": [
@@ -739,8 +739,8 @@
      "naam": "Mont Blanc",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Technische storing, opening verwacht"
     },
     {
      "naam": "Clocheret",
@@ -767,8 +767,8 @@
      "naam": "Snowpark",
      "type": "sleeplift",
      "uren": "09:15–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Tommelet",
@@ -941,11 +941,11 @@
   "ARC 1600|FUNI|FUNICULAIRE": "1 07:30–23:15",
   "ARC 1600|TSD|ARPETTE.": "1 09:10–16:20",
   "ARC 1600|TSD|CACHETTE.": "1 09:00–16:30",
-  "ARC 1600|TSD|MONT BLANC.": "1 09:00–16:25",
+  "ARC 1600|TSD|MONT BLANC.": "0 09:00–16:25",
   "ARC 1600|TS|CLOCHERET.": "1 09:15–16:10",
   "ARC 1600|TS|COMBETTES.": "1 09:00–16:40",
   "ARC 1600|TK|MILLERETTE": "0 09:00–16:30",
-  "ARC 1600|TK|SNOWPARK": "0 09:15–16:25",
+  "ARC 1600|TK|SNOWPARK": "1 09:15–16:25",
   "ARC 1600|TK|TOMMELET": "1 09:00–16:20",
   "ARC 1600|TK|VEZAILLE": "0 09:15–16:20",
   "ARC 1600|A-V|JARDIN MILLERETTE": "0 09:00–17:00",

@@ -1,6 +1,6 @@
 {
- "bijgewerkt": "2027-01-01T12:55:00+01:00",
- "lawine": 3,
+ "bijgewerkt": "2027-01-01T14:14:00+01:00",
+ "lawine": 4,
  "hoogte": {
   "nu": [
    {
@@ -534,11 +534,11 @@
    14
   ],
   "blauw": [
-   43,
+   40,
    49
   ],
   "rood": [
-   30,
+   22,
    35
   ],
   "zwart": [
@@ -601,8 +601,8 @@
      "naam": "Arcabulle",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Pre St Esprit",
@@ -622,7 +622,7 @@
      "naam": "Comborciere",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -636,8 +636,8 @@
      "naam": "Plagnettes",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Grand Col",
@@ -707,7 +707,7 @@
      "type": "gondel",
      "uren": "08:30–23:30",
      "open": true,
-     "opm": "Pauze 21:00–21:30"
+     "opm": ""
     }
    ]
   },
@@ -746,8 +746,8 @@
      "naam": "Clocheret",
      "type": "stoeltjeslift",
      "uren": "09:15–16:10",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Combettes",
@@ -807,8 +807,8 @@
      "naam": "Transarc 2",
      "type": "gondel",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Villards",
@@ -942,7 +942,7 @@
   "ARC 1600|TSD|ARPETTE.": "1 09:10–16:20",
   "ARC 1600|TSD|CACHETTE.": "1 09:00–16:30",
   "ARC 1600|TSD|MONT BLANC.": "1 09:00–16:25",
-  "ARC 1600|TS|CLOCHERET.": "1 09:15–16:10",
+  "ARC 1600|TS|CLOCHERET.": "0 09:15–16:10",
   "ARC 1600|TS|COMBETTES.": "1 09:00–16:40",
   "ARC 1600|TK|MILLERETTE": "0 09:00–16:30",
   "ARC 1600|TK|SNOWPARK": "1 09:15–16:25",
@@ -953,9 +953,9 @@
   "ARC 1600|A-V|VEZAILLE": "0 09:15–17:10",
   "ARC 1600|A-B|ARPETTE 1": "1 09:00–17:00",
   "ARC 1600|A-B|BELVEDERE 3": "1 09:00–16:55",
-  "ARC 1600|A-B|BELVEDERE 4": "1 09:00–16:55",
+  "ARC 1600|A-B|BELVEDERE 4": "0 09:00–16:55",
   "ARC 1600|A-B|BOIS DE SAULE": "0 09:00–17:00",
-  "ARC 1600|A-B|CLAPET": "1 09:15–16:40",
+  "ARC 1600|A-B|CLAPET": "0 09:15–16:40",
   "ARC 1600|A-B|COMBETTES": "1 09:00–17:10",
   "ARC 1600|A-B|GOLLET": "1 09:00–17:00",
   "ARC 1600|A-B|LUTINS": "1 09:00–17:00",
@@ -964,14 +964,14 @@
   "ARC 1600|A-R|AROLLES": "1 09:00–17:00",
   "ARC 1600|A-R|CACHETTE": "1 09:00–17:00",
   "ARC 1600|A-R|CLAIR BLANC": "1 09:10–16:50",
-  "ARC 1600|A-R|CLOCHERET": "1 09:15–16:40",
+  "ARC 1600|A-R|CLOCHERET": "0 09:15–16:40",
   "ARC 1600|A-R|GRANGES": "0 09:00–17:00",
   "ARC 1600|A-N|FOND BLANC": "1 09:10–16:50",
   "ARC 1600|A-N|MALGOVERT": "0 09:00–16:55",
   "ARC 1600|A-N|ROUELLES": "1 09:00–17:00",
   "ARC 1800|TPH|DAHU": "1 08:30–23:00",
   "ARC 1800|TC|TRANSARC 1": "1 09:00–16:10",
-  "ARC 1800|TC|TRANSARC 2": "1 09:05–16:20",
+  "ARC 1800|TC|TRANSARC 2": "0 09:05–16:20",
   "ARC 1800|TC|VILLARDS": "1 09:00–19:30",
   "ARC 1800|TSD|CARRELEY.": "1 09:05–16:20",
   "ARC 1800|TSD|VAGERE.": "1 09:00–16:25",
@@ -994,22 +994,22 @@
   "ARC 1800|A-R|COL DES FRETTES": "1 09:10–16:50",
   "ARC 1800|A-R|FROIDE FONTAINE": "1 09:05–16:50",
   "ARC 1800|A-R|GOLF": "1 09:00–16:55",
-  "ARC 1800|A-R|GRAND RENARD": "1 09:05–16:50",
+  "ARC 1800|A-R|GRAND RENARD": "0 09:05–16:50",
   "ARC 1800|A-R|GRANDS MELEZES": "1 09:00–16:55",
   "ARC 1800|A-R|LES COQS": "1 09:00–16:55",
-  "ARC 1800|A-R|PETIT RENARD": "1 09:05–16:50",
+  "ARC 1800|A-R|PETIT RENARD": "0 09:05–16:50",
   "ARC 1800|A-R|RECHES 1": "1 09:05–16:50",
   "ARC 1800|A-R|RECHES 2": "1 09:05–16:50",
   "ARC 1800|A-R|VAGERE": "1 09:00–16:55",
   "ARC 1800|ZL-R|STADE DE SLALOM TETRAS": "0 09:00–16:55",
   "ARC 2000|TPH|AIGUILLE ROUGE..": "0 09:45–15:35",
   "ARC 2000|TC|VARET": "0 09:15–16:05",
-  "ARC 2000|TSDB|ARCABULLE": "1 09:05–16:20",
+  "ARC 2000|TSDB|ARCABULLE": "0 09:05–16:20",
   "ARC 2000|TSDB|PRE ST ESPRIT": "1 09:00–16:30",
   "ARC 2000|TSD|BOIS DE L'OURS.": "1 09:05–16:20",
-  "ARC 2000|TSD|COMBORCIERE.": "1 09:00–16:25",
+  "ARC 2000|TSD|COMBORCIERE.": "0 09:00–16:25",
   "ARC 2000|TSD|MARMOTTES.": "1 09:00–16:40",
-  "ARC 2000|TSD|PLAGNETTES.": "1 09:05–16:20",
+  "ARC 2000|TSD|PLAGNETTES.": "0 09:05–16:20",
   "ARC 2000|TS|GRAND COL.": "0 09:30–16:05",
   "ARC 2000|TS|LANCHETTES": "0 09:05–16:15",
   "ARC 2000|TS|ST JACQUES.": "1 09:05–16:15",
@@ -1026,15 +1026,15 @@
   "ARC 2000|A-V|ST JACQUES": "1 09:05–16:45",
   "ARC 2000|A-B|BOSSE DE LA FLAMME": "1 09:05–16:55",
   "ARC 2000|A-B|COL DE LA CHAL": "0 09:05–16:50",
-  "ARC 2000|A-B|DENTS DU PEIGNE": "1 09:05–16:50",
+  "ARC 2000|A-B|DENTS DU PEIGNE": "0 09:05–16:50",
   "ARC 2000|A-B|EDELWEISS": "1 09:05–16:50",
   "ARC 2000|A-B|LAC DES COMBES": "1 08:45–16:45",
   "ARC 2000|A-B|MARAIS": "1 09:05–16:45",
   "ARC 2000|A-B|MARMOTTES": "1 08:55–16:55",
   "ARC 2000|A-B|PISTE À STEF": "1 08:55–17:10",
   "ARC 2000|A-B|PLAN": "1 09:05–16:50",
-  "ARC 2000|A-B|PLAN DES EAUX": "1 09:05–16:50",
-  "ARC 2000|A-B|PLAN VERT": "1 09:05–16:50",
+  "ARC 2000|A-B|PLAN DES EAUX": "0 09:05–16:50",
+  "ARC 2000|A-B|PLAN VERT": "0 09:05–16:50",
   "ARC 2000|A-B|RESERVOIR": "1 09:05–16:45",
   "ARC 2000|A-B|VALLEE DE L'ARC 1": "1 08:55–17:10",
   "ARC 2000|A-B|VALLEE DE L'ARC 2": "1 09:05–16:50",
@@ -1044,15 +1044,15 @@
   "ARC 2000|A-R|ARANDELIERES 2": "0 09:45–16:05",
   "ARC 2000|A-R|GRAND COL": "0 09:30–16:35",
   "ARC 2000|A-R|LAC": "1 09:05–16:50",
-  "ARC 2000|A-R|MUGUET": "1 09:00–16:55",
-  "ARC 2000|A-R|PLAGNETTES": "1 09:05–16:50",
-  "ARC 2000|A-R|SECRET": "1 09:00–16:55",
-  "ARC 2000|A-R|TEPPES": "1 09:05–16:50",
-  "ARC 2000|A-R|TUFFES": "1 09:05–16:50",
+  "ARC 2000|A-R|MUGUET": "0 09:00–16:55",
+  "ARC 2000|A-R|PLAGNETTES": "0 09:05–16:50",
+  "ARC 2000|A-R|SECRET": "0 09:00–16:55",
+  "ARC 2000|A-R|TEPPES": "0 09:05–16:50",
+  "ARC 2000|A-R|TUFFES": "0 09:05–16:50",
   "ARC 2000|A-N|AIGUILLE ROUGE": "0 09:45–16:05",
   "ARC 2000|A-N|BOIS DE L'OURS": "0 09:05–16:50",
   "ARC 2000|A-N|COMBES": "0 09:05–16:45",
-  "ARC 2000|A-N|COMBORCIERE": "1 09:00–16:55",
+  "ARC 2000|A-N|COMBORCIERE": "0 09:00–16:55",
   "ARC 2000|A-N|CRETES": "0 09:15–16:35",
   "ARC 2000|A-N|DOU DE HOMME": "0 09:15–16:35",
   "ARC 2000|A-N|DROSET": "0 09:05–16:50",

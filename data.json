@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T14:14:00+01:00",
+ "bijgewerkt": "2027-01-01T15:09:00+01:00",
  "lawine": 4,
  "hoogte": {
   "nu": [
@@ -119,7 +119,7 @@
     "d": "2027-01-01",
     "berg": 230,
     "midden": 127,
-    "dal": 48,
+    "dal": 58,
     "v": false
    }
   ],
@@ -530,11 +530,11 @@
  ],
  "pistes": {
   "groen": [
-   12,
+   10,
    14
   ],
   "blauw": [
-   40,
+   37,
    49
   ],
   "rood": [
@@ -561,7 +561,7 @@
      "naam": "Droset",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -615,8 +615,8 @@
      "naam": "Bois de l'Ours",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Comborciere",
@@ -657,8 +657,8 @@
      "naam": "St Jacques",
      "type": "stoeltjeslift",
      "uren": "09:05–16:15",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Lac des Combes",
@@ -725,8 +725,8 @@
      "naam": "Arpette",
      "type": "stoeltjeslift",
      "uren": "09:10–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Cachette",
@@ -821,8 +821,8 @@
      "naam": "Carreley",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Harde wind"
     },
     {
      "naam": "Vagere",
@@ -939,7 +939,7 @@
  ],
  "status": {
   "ARC 1600|FUNI|FUNICULAIRE": "1 07:30–23:15",
-  "ARC 1600|TSD|ARPETTE.": "1 09:10–16:20",
+  "ARC 1600|TSD|ARPETTE.": "0 09:10–16:20",
   "ARC 1600|TSD|CACHETTE.": "1 09:00–16:30",
   "ARC 1600|TSD|MONT BLANC.": "1 09:00–16:25",
   "ARC 1600|TS|CLOCHERET.": "0 09:15–16:10",
@@ -973,7 +973,7 @@
   "ARC 1800|TC|TRANSARC 1": "1 09:00–16:10",
   "ARC 1800|TC|TRANSARC 2": "0 09:05–16:20",
   "ARC 1800|TC|VILLARDS": "1 09:00–19:30",
-  "ARC 1800|TSD|CARRELEY.": "1 09:05–16:20",
+  "ARC 1800|TSD|CARRELEY.": "0 09:05–16:20",
   "ARC 1800|TSD|VAGERE.": "1 09:00–16:25",
   "ARC 1800|TS|CHARMETTOGER.": "1 09:00–16:15",
   "ARC 1800|TS|JARDIN ALPIN": "1 08:45–16:05",
@@ -1006,13 +1006,13 @@
   "ARC 2000|TC|VARET": "0 09:15–16:05",
   "ARC 2000|TSDB|ARCABULLE": "0 09:05–16:20",
   "ARC 2000|TSDB|PRE ST ESPRIT": "1 09:00–16:30",
-  "ARC 2000|TSD|BOIS DE L'OURS.": "1 09:05–16:20",
+  "ARC 2000|TSD|BOIS DE L'OURS.": "0 09:05–16:20",
   "ARC 2000|TSD|COMBORCIERE.": "0 09:00–16:25",
   "ARC 2000|TSD|MARMOTTES.": "1 09:00–16:40",
   "ARC 2000|TSD|PLAGNETTES.": "0 09:05–16:20",
   "ARC 2000|TS|GRAND COL.": "0 09:30–16:05",
   "ARC 2000|TS|LANCHETTES": "0 09:05–16:15",
-  "ARC 2000|TS|ST JACQUES.": "1 09:05–16:15",
+  "ARC 2000|TS|ST JACQUES.": "0 09:05–16:15",
   "ARC 2000|TK|LAC DES COMBES": "1 08:45–16:15",
   "ARC 2000|TK|RHODOS": "1 08:45–16:20",
   "ARC 2000|TR|ELDORADOR.": "1 09:00–16:45",
@@ -1021,21 +1021,21 @@
   "ARC 2000|TLC|PLAN VERT.": "1 09:10–16:35",
   "ARC 2000|TB|CABRIOLET": "1 08:30–23:30",
   "ARC 2000|A-V|1ERE GLISSE 2000": "1 09:00–16:45",
-  "ARC 2000|A-V|1ERS VIRAGES (BAS KL)": "1 09:05–16:45",
-  "ARC 2000|A-V|CHALETS": "1 09:05–17:10",
+  "ARC 2000|A-V|1ERS VIRAGES (BAS KL)": "0 09:05–16:45",
+  "ARC 2000|A-V|CHALETS": "0 09:05–17:10",
   "ARC 2000|A-V|ST JACQUES": "1 09:05–16:45",
   "ARC 2000|A-B|BOSSE DE LA FLAMME": "1 09:05–16:55",
   "ARC 2000|A-B|COL DE LA CHAL": "0 09:05–16:50",
   "ARC 2000|A-B|DENTS DU PEIGNE": "0 09:05–16:50",
-  "ARC 2000|A-B|EDELWEISS": "1 09:05–16:50",
+  "ARC 2000|A-B|EDELWEISS": "0 09:05–16:50",
   "ARC 2000|A-B|LAC DES COMBES": "1 08:45–16:45",
-  "ARC 2000|A-B|MARAIS": "1 09:05–16:45",
+  "ARC 2000|A-B|MARAIS": "0 09:05–16:45",
   "ARC 2000|A-B|MARMOTTES": "1 08:55–16:55",
   "ARC 2000|A-B|PISTE À STEF": "1 08:55–17:10",
   "ARC 2000|A-B|PLAN": "1 09:05–16:50",
   "ARC 2000|A-B|PLAN DES EAUX": "0 09:05–16:50",
   "ARC 2000|A-B|PLAN VERT": "0 09:05–16:50",
-  "ARC 2000|A-B|RESERVOIR": "1 09:05–16:45",
+  "ARC 2000|A-B|RESERVOIR": "0 09:05–16:45",
   "ARC 2000|A-B|VALLEE DE L'ARC 1": "1 08:55–17:10",
   "ARC 2000|A-B|VALLEE DE L'ARC 2": "1 09:05–16:50",
   "ARC 2000|A-B|VALLEE DE L'ARC 3": "0 09:05–16:50",
@@ -1096,7 +1096,7 @@
   "PEISEY-VALLANDRY|A-N|BOSSES": "1 09:15–16:55",
   "PEISEY-VALLANDRY|A-N|ECUREUILS": "1 09:00–17:00",
   "VILLAROGER|TC|VILLAROGER.": "1 09:00–16:05",
-  "VILLAROGER|TS|DROSET.": "1 09:05–16:20",
+  "VILLAROGER|TS|DROSET.": "0 09:05–16:20",
   "VILLAROGER|TK|RHONAZ.": "1 09:05–16:00",
   "VILLAROGER|TLC|AZURE": "1 09:10–16:00",
   "VILLAROGER|A-V|1ERE GLISSE VILLAROGER": "1 09:10–16:35",

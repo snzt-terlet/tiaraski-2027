@@ -58,6 +58,7 @@ details.klap{margin-top:12px;border-top:1px solid var(--line);border-bottom:1px 
 <div class="live"><iframe id="live" title="Live pistekaart van Paradiski" src="https://lumiplay.link/interactive-map/Paradiski/fr" loading="lazy" allow="fullscreen; geolocation"></iframe><button id="slot" aria-label="Pistekaart bedienen"><span>Tik om de kaart te bedienen</span></button></div>
 <div class="row"><button id="vast" hidden>Kaart vastzetten</button><a class="btn" href="https://lumiplay.link/interactive-map/Paradiski/fr">Open op volledig scherm</a></div>
 <div class="kopi"><h3 class="kop">Liften per gebied</h3><button class="i" aria-expanded="false" aria-controls="i7" aria-label="Uitleg over het liftoverzicht"></button></div><div class="info" id="i7" hidden><p>Elk vakje is een lift: gevuld is open, een kruis is dicht. Tik op een gebied om de liften te zien.</p></div>
+<p id="lv" hidden style="font-weight:600"></p>
 <div id="kaart"></div>
 <h3 style="margin:20px 0 0">Open pistes</h3><div class="ps" id="ps"></div><details class="klap" id="liften"><summary><span class="aan">Toon liftenlijst</span><span class="uit">Verberg liftenlijst</span></summary><div class="row" id="chips"></div><ul id="lijst"></ul></details></div></section>
 <section><div class="w m"><h2 style="font-size:24px;color:var(--ink)">Bronnen</h2><p>Verse sneeuw, temperatuur, wolken en wind, bij elk bezoek opnieuw opgehaald: <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Liften, pistes, lawinegevaar en gemeten sneeuwhoogte: <a href="https://bulletin.lumiplan.pro/bulletin.php?station=les-arcs&amp;region=alpes&amp;pays=france&amp;lang=fr">bulletin van Les Arcs</a>. Live pistekaart: <a href="https://lumiplay.link/interactive-map/Paradiski/fr">Lumiplan</a>. Eerdere sneeuwhoogtes: <a href="https://www.skipass.com/neige/les-arcs.html">Skipass</a>.</p><p>Dit is geen officiële app van Les Arcs. Controleer ter plaatse altijd de borden en het lawinebericht.</p></div></section>
@@ -125,6 +126,9 @@ const EN={"Restaurant of wc in de buurt":"Food or toilet nearby","Snelste route 
  "Overdag wordt dit ongeveer elk uur bijgewerkt.": "Updated about every hour during the day.",
  "Let op: deze liftstatus is van": "Please note: this lift status is from",
  "Bekijk de actuele status via de knop.": "Use the button for the current status.",
+ "Let op: deze liftstand is waarschijnlijk verouderd, want alle liften staan op dicht. Probeer het later nog eens of bekijk de actuele status via de knop.": "Please note: this lift status is probably out of date, as all lifts are shown as closed. Try again later or use the button for the current status.",
+ "Waarschijnlijk verouderd: alle liften staan op dicht. Probeer het later nog eens.": "Probably out of date: all lifts are shown as closed. Try again later.",
+ "liften open niet bekend": "lifts open not known",
  "De gegevens konden niet worden geladen. Ververs de pagina.": "The data could not be loaded. Refresh the page.",
  "De weerdienst is nu niet bereikbaar. Dit zijn de laatst opgeslagen cijfers.": "The weather service cannot be reached right now. These are the last saved figures.",
  "Berekend door weermodellen, op 2000 m. Lichte balken zijn verwacht.": "Calculated by weather models, at 2000 m. Lighter bars are forecast.",
@@ -242,15 +246,18 @@ const weer=async()=>{const u='https://api.open-meteo.com/v1/forecast?latitude=45
  if(t[0]<=l.d)t.forEach((d,i)=>{if(d<=l.d)return;['berg','midden','dal'].forEach((k,j)=>{if(s[k]!=null)s[k]+=a[j].daily.snowfall_sum[i]||0});h.push({d,berg:R(s.berg),midden:R(s.midden),dal:R(s.dal),v:true})});D.hoogte.nu=h};
 const lees=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
 let live=true;
+// overdag hoort er altijd wel een lift open te zijn: staat alles dicht, dan geeft de bron waarschijnlijk oude gegevens door
+const muf=()=>{const[h,m]=new Date().toLocaleTimeString('nl-NL',{timeZone:'Europe/Paris',hour:'2-digit',minute:'2-digit'}).split(':'),t=h*60+ +m;return t>=570&&t<960&&D.sectoren.every(s=>s.liften.every(l=>!l.open))};
 const toon=()=>{statisch();if(!D)return;
  const n=D.hoogte.nu.filter(q=>!q.v).at(-1),t=D.temp.filter(q=>!q.v).at(-1),all=D.sectoren.flatMap(s=>s.liften),u=new Date(D.bijgewerkt),oud=u.toDateString()!==new Date().toDateString(),f=D.vers.filter(q=>q.v),P={timeZone:'Europe/Paris'},klok={hour:'2-digit',minute:'2-digit',...P},dag={day:'numeric',month:'long',...P};
  $('hb').textContent=nl(n.berg);$('hm').textContent=nl(n.midden);$('hd').textContent=nl(n.dal);
  for(const[i,k]of[['tb','berg'],['tm','midden'],['td','dal']])$(i).textContent=!live&&oud?mm(t[k])+' '+T('op')+' '+kort(t.d):T('vandaag')+' '+mm(t[k]);
  $('stand').textContent='Les Arcs · '+T('sneeuwhoogte en liften van')+' '+u.toLocaleDateString(loc(),dag)+', '+u.toLocaleTimeString(loc(),klok)+' · '+T(live?'weer zojuist opgehaald':'weer niet bijgewerkt');
- $('lw').hidden=false;$('lw').textContent=oud?T('Let op: deze liftstatus is van')+' '+u.toLocaleDateString(loc(),dag)+'. '+T('Bekijk de actuele status via de knop.'):T('Stand van')+' '+u.toLocaleTimeString(loc(),klok)+'. '+T('Overdag wordt dit ongeveer elk uur bijgewerkt.');
+ $('lw').hidden=false;$('lw').textContent=oud?T('Let op: deze liftstatus is van')+' '+u.toLocaleDateString(loc(),dag)+'. '+T('Bekijk de actuele status via de knop.'):muf()?T('Let op: deze liftstand is waarschijnlijk verouderd, want alle liften staan op dicht. Probeer het later nog eens of bekijk de actuele status via de knop.'):T('Stand van')+' '+u.toLocaleTimeString(loc(),klok)+'. '+T('Overdag wordt dit ongeveer elk uur bijgewerkt.');
  $('n2').textContent=T(live?'Berekend door weermodellen, op 2000 m. Lichte balken zijn verwacht.':'De weerdienst is nu niet bereikbaar. Dit zijn de laatst opgeslagen cijfers.');
  $('n3').textContent=T(live?'De lijnen tonen het maximum per dag, de tabel minimum en maximum. Berekend door weermodellen, dus geen thermometerstanden.':'De weerdienst is nu niet bereikbaar. Dit zijn de laatst opgeslagen cijfers.');
  $('kl').textContent=all.filter(l=>l.open).length+' / '+all.length;$('kl').nextSibling.textContent=oud?T('liften open op')+' '+kort(n.d):T('liften open');
+ $('lv').hidden=oud||!muf();if(!$('lv').hidden){$('lv').textContent=T('Waarschijnlijk verouderd: alle liften staan op dicht. Probeer het later nog eens.');$('kl').textContent='–';$('kl').nextSibling.textContent=T('liften open niet bekend')}
  $('ka').textContent=oud||D.lawine==null?'–':D.lawine+' / 5';$('ka').nextSibling.textContent=T(oud?'lawinegevaar onbekend':'lawinegevaar');
  $('kv').textContent=f.length?Math.round(f.reduce((a,q)=>a+q.cm,0))+' cm':'–';$('kv').nextSibling.textContent=f.length?T('nieuwe sneeuw verwacht t/m')+' '+kort(f.at(-1).d):T('verwachting niet beschikbaar');
  $('ps').innerHTML=[['groen','#1a9a4a'],['blauw','#2472d8'],['rood','#d8232a'],['zwart','var(--ink)']].map(([k,c])=>`<div style="border-color:${c}"><b>${+D.pistes[k][0]} / ${+D.pistes[k][1]}</b>${T(k)}</div>`).join('');

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T17:59:00+01:00",
+ "bijgewerkt": "2027-01-02T08:17:00+01:00",
  "lawine": 4,
  "hoogte": {
   "nu": [
@@ -117,6 +117,13 @@
    },
    {
     "d": "2027-01-01",
+    "berg": 230,
+    "midden": 127,
+    "dal": 58,
+    "v": false
+   },
+   {
+    "d": "2027-01-02",
     "berg": 230,
     "midden": 127,
     "dal": 58,
@@ -526,12 +533,28 @@
     1
    ],
    "v": false
+  },
+  {
+   "d": "2027-01-02",
+   "berg": [
+    -3,
+    -3
+   ],
+   "midden": [
+    -3,
+    -3
+   ],
+   "dal": [
+    0,
+    2
+   ],
+   "v": false
   }
  ],
  "pistes": {
   "groen": [
    0,
-   24
+   26
   ],
   "blauw": [
    0,
@@ -562,7 +585,7 @@
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Rhonaz",
@@ -576,7 +599,7 @@
      "type": "touwlift",
      "uren": "09:10–16:00",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     }
    ]
   },
@@ -616,7 +639,7 @@
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Comborciere",
@@ -637,7 +660,7 @@
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": ""
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Grand Col",
@@ -700,14 +723,14 @@
      "type": "touwlift",
      "uren": "09:10–16:35",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Cabriolet",
      "type": "gondel",
      "uren": "08:30–23:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht, pauze 21:00–21:30"
     }
    ]
   },
@@ -717,7 +740,7 @@
     {
      "naam": "Funiculaire",
      "type": "kabelspoor",
-     "uren": "07:30–23:15",
+     "uren": "07:30–23:00",
      "open": true,
      "opm": ""
     },
@@ -793,8 +816,8 @@
      "naam": "Dahu",
      "type": "kabelbaan",
      "uren": "08:30–23:00",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Transarc 1",
@@ -814,15 +837,15 @@
      "naam": "Villards",
      "type": "gondel",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Carreley",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Vagere",
@@ -856,8 +879,8 @@
      "naam": "1ers Virages 1800",
      "type": "touwlift",
      "uren": "09:00–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -868,8 +891,8 @@
      "naam": "Televillage",
      "type": "gondel",
      "uren": "08:30–19:30",
-     "open": true,
-     "opm": ""
+     "open": false,
+     "opm": "Opening verwacht"
     },
     {
      "naam": "Vallandry",
@@ -890,7 +913,7 @@
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
      "open": false,
-     "opm": "Opening verwacht"
+     "opm": ""
     },
     {
      "naam": "Peisey",
@@ -938,7 +961,7 @@
   }
  ],
  "status": {
-  "ARC 1600|FUNI|FUNICULAIRE": "1 07:30–23:15",
+  "ARC 1600|FUNI|FUNICULAIRE": "1 07:30–23:00",
   "ARC 1600|TSD|ARPETTE.": "0 09:10–16:20",
   "ARC 1600|TSD|CACHETTE.": "0 09:00–16:30",
   "ARC 1600|TSD|MONT BLANC.": "0 09:00–16:25",
@@ -969,19 +992,19 @@
   "ARC 1600|A-N|FOND BLANC": "0 09:10–16:50",
   "ARC 1600|A-N|MALGOVERT": "0 09:00–16:55",
   "ARC 1600|A-N|ROUELLES": "0 09:00–17:00",
-  "ARC 1800|TPH|DAHU": "1 08:30–23:00",
+  "ARC 1800|TPH|DAHU": "0 08:30–23:00",
   "ARC 1800|TC|TRANSARC 1": "0 09:00–16:10",
   "ARC 1800|TC|TRANSARC 2": "0 09:05–16:20",
-  "ARC 1800|TC|VILLARDS": "1 09:00–19:30",
+  "ARC 1800|TC|VILLARDS": "0 09:00–19:30",
   "ARC 1800|TSD|CARRELEY.": "0 09:05–16:20",
   "ARC 1800|TSD|VAGERE.": "0 09:00–16:25",
   "ARC 1800|TS|CHARMETTOGER.": "0 09:00–16:15",
   "ARC 1800|TS|JARDIN ALPIN": "0 08:45–16:05",
   "ARC 1800|TR|1ere GLISSE 1800": "0 10:15–16:30",
-  "ARC 1800|TLC|1ers VIRAGES 1800": "1 09:00–19:30",
+  "ARC 1800|TLC|1ers VIRAGES 1800": "0 09:00–19:30",
   "ARC 1800|A-V|1ERE GLISSE 1800": "0 10:15–17:00",
   "ARC 1800|A-V|1ERS VIRAGES 1800": "0 09:15–17:10",
-  "ARC 1800|A-V|Piste des Minis": "1 09:00–20:00",
+  "ARC 1800|A-V|Piste des Minis": "0 09:00–20:00",
   "ARC 1800|A-B|ARPETTE 2": "0 09:10–16:50",
   "ARC 1800|A-B|ARPETTE 3": "0 09:10–16:50",
   "ARC 1800|A-B|BELVEDERE 2": "0 09:00–17:00",
@@ -1019,7 +1042,7 @@
   "ARC 2000|TR|ETERLOU": "0 09:20–16:25",
   "ARC 2000|TR|FLAMME OLYMPIQUE": "0 09:05–16:25",
   "ARC 2000|TLC|PLAN VERT.": "0 09:10–16:35",
-  "ARC 2000|TB|CABRIOLET": "1 08:30–23:30",
+  "ARC 2000|TB|CABRIOLET": "0 08:30–23:30",
   "ARC 2000|A-V|1ERE GLISSE 2000": "0 09:00–16:45",
   "ARC 2000|A-V|1ERS VIRAGES (BAS KL)": "0 09:05–16:45",
   "ARC 2000|A-V|CHALETS": "0 09:05–17:10",
@@ -1060,7 +1083,7 @@
   "ARC 2000|A-N|LANCHES": "0 09:15–16:35",
   "ARC 2000|A-N|REFUGE": "0 09:30–16:35",
   "ARC 2000|A-N|ROBERT BLANC": "0 09:45–16:05",
-  "PEISEY-VALLANDRY|TC|TELEVILLAGE": "1 08:30–19:30",
+  "PEISEY-VALLANDRY|TC|TELEVILLAGE": "0 08:30–19:30",
   "PEISEY-VALLANDRY|TC|VALLANDRY": "0 09:00–16:30",
   "PEISEY-VALLANDRY|TSD|DERBY": "0 09:15–16:25",
   "PEISEY-VALLANDRY|TSD|GRIZZLY": "0 09:00–16:25",

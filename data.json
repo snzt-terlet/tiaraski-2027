@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-02T09:05:00+01:00",
+ "bijgewerkt": "2027-01-02T09:58:00+01:00",
  "lawine": 4,
  "hoogte": {
   "nu": [
@@ -124,9 +124,9 @@
    },
    {
     "d": "2027-01-02",
-    "berg": 230,
-    "midden": 127,
-    "dal": 58,
+    "berg": 285,
+    "midden": 168,
+    "dal": 93,
     "v": false
    }
   ],
@@ -537,31 +537,31 @@
   {
    "d": "2027-01-02",
    "berg": [
-    -3,
-    -3
+    -8,
+    -5
    ],
    "midden": [
     -3,
     -3
    ],
    "dal": [
-    0,
-    2
+    -2,
+    -1
    ],
    "v": false
   }
  ],
  "pistes": {
   "groen": [
-   0,
-   16
+   9,
+   14
   ],
   "blauw": [
-   11,
+   21,
    49
   ],
   "rood": [
-   2,
+   12,
    35
   ],
   "zwart": [
@@ -599,7 +599,7 @@
      "type": "touwlift",
      "uren": "09:10–16:00",
      "open": false,
-     "opm": ""
+     "opm": "Opening verwacht"
     }
    ]
   },
@@ -624,15 +624,15 @@
      "naam": "Arcabulle",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
      "naam": "Pre St Esprit",
      "type": "stoeltjeslift",
      "uren": "09:00–16:30",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Bois de l'Ours",
@@ -652,14 +652,14 @@
      "naam": "Marmottes",
      "type": "stoeltjeslift",
      "uren": "09:00–16:40",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Plagnettes",
      "type": "stoeltjeslift",
      "uren": "09:05–16:20",
-     "open": true,
+     "open": false,
      "opm": ""
     },
     {
@@ -687,15 +687,15 @@
      "naam": "Lac des Combes",
      "type": "sleeplift",
      "uren": "08:45–16:15",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Rhodos",
      "type": "sleeplift",
      "uren": "08:45–16:20",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Eldorador",
@@ -708,8 +708,8 @@
      "naam": "Eterlou",
      "type": "loopband",
      "uren": "09:20–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Flamme Olympique",
@@ -762,8 +762,8 @@
      "naam": "Mont Blanc",
      "type": "stoeltjeslift",
      "uren": "09:00–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Clocheret",
@@ -804,8 +804,8 @@
      "naam": "Vezaille",
      "type": "sleeplift",
      "uren": "09:15–16:20",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     }
    ]
   },
@@ -815,9 +815,9 @@
     {
      "naam": "Dahu",
      "type": "kabelbaan",
-     "uren": "08:30–09:00",
-     "open": false,
-     "opm": "Opening verwacht"
+     "uren": "08:30–23:00",
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Transarc 1",
@@ -865,8 +865,8 @@
      "naam": "Jardin Alpin",
      "type": "stoeltjeslift",
      "uren": "08:45–16:05",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "1ere Glisse 1800",
@@ -926,8 +926,8 @@
      "naam": "2300",
      "type": "stoeltjeslift",
      "uren": "09:15–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Parchey",
@@ -947,8 +947,8 @@
      "naam": "Cabri",
      "type": "sleeplift",
      "uren": "09:15–16:25",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "1ere Glisse",
@@ -964,25 +964,25 @@
   "ARC 1600|FUNI|FUNICULAIRE": "1 07:30–23:00",
   "ARC 1600|TSD|ARPETTE.": "0 09:10–16:20",
   "ARC 1600|TSD|CACHETTE.": "1 09:00–16:30",
-  "ARC 1600|TSD|MONT BLANC.": "0 09:00–16:25",
+  "ARC 1600|TSD|MONT BLANC.": "1 09:00–16:25",
   "ARC 1600|TS|CLOCHERET.": "0 09:15–16:10",
   "ARC 1600|TS|COMBETTES.": "1 09:00–16:40",
   "ARC 1600|TK|MILLERETTE": "0 09:00–16:30",
   "ARC 1600|TK|SNOWPARK": "0 09:15–16:25",
   "ARC 1600|TK|TOMMELET": "1 09:00–16:20",
-  "ARC 1600|TK|VEZAILLE": "0 09:15–16:20",
+  "ARC 1600|TK|VEZAILLE": "1 09:15–16:20",
   "ARC 1600|A-V|JARDIN MILLERETTE": "0 09:00–17:00",
   "ARC 1600|A-V|PISTE DES ANIMAUX": "1 09:00–17:10",
-  "ARC 1600|A-V|VEZAILLE": "0 09:15–17:10",
+  "ARC 1600|A-V|VEZAILLE": "1 09:15–17:10",
   "ARC 1600|A-B|ARPETTE 1": "1 09:00–17:00",
-  "ARC 1600|A-B|BELVEDERE 3": "0 09:00–16:55",
+  "ARC 1600|A-B|BELVEDERE 3": "1 09:00–16:55",
   "ARC 1600|A-B|BELVEDERE 4": "0 09:00–16:55",
   "ARC 1600|A-B|BOIS DE SAULE": "0 09:00–17:00",
   "ARC 1600|A-B|CLAPET": "0 09:15–16:40",
   "ARC 1600|A-B|COMBETTES": "1 09:00–17:10",
   "ARC 1600|A-B|GOLLET": "1 09:00–17:00",
   "ARC 1600|A-B|LUTINS": "1 09:00–17:00",
-  "ARC 1600|A-B|MONT BLANC": "0 09:00–16:55",
+  "ARC 1600|A-B|MONT BLANC": "1 09:00–16:55",
   "ARC 1600|A-B|TRAVERSEE 1": "1 09:00–17:00",
   "ARC 1600|A-R|AROLLES": "1 09:00–17:00",
   "ARC 1600|A-R|CACHETTE": "1 09:00–17:00",
@@ -992,20 +992,20 @@
   "ARC 1600|A-N|FOND BLANC": "0 09:10–16:50",
   "ARC 1600|A-N|MALGOVERT": "0 09:00–16:55",
   "ARC 1600|A-N|ROUELLES": "1 09:00–17:00",
-  "ARC 1800|TPH|DAHU": "0 08:30–09:00",
+  "ARC 1800|TPH|DAHU": "1 08:30–23:00",
   "ARC 1800|TC|TRANSARC 1": "1 09:00–16:10",
   "ARC 1800|TC|TRANSARC 2": "0 09:05–16:20",
   "ARC 1800|TC|VILLARDS": "1 09:00–19:30",
   "ARC 1800|TSD|CARRELEY.": "0 09:05–16:20",
   "ARC 1800|TSD|VAGERE.": "1 09:00–16:25",
   "ARC 1800|TS|CHARMETTOGER.": "0 09:00–16:15",
-  "ARC 1800|TS|JARDIN ALPIN": "0 08:45–16:05",
+  "ARC 1800|TS|JARDIN ALPIN": "1 08:45–16:05",
   "ARC 1800|TR|1ere GLISSE 1800": "0 10:15–16:30",
   "ARC 1800|TLC|1ers VIRAGES 1800": "1 09:00–19:30",
-  "ARC 1800|A-V|1ERE GLISSE 1800": "0 10:15–17:00",
-  "ARC 1800|A-V|1ERS VIRAGES 1800": "0 09:15–17:10",
+  "ARC 1800|A-V|1ERE GLISSE 1800": "1 10:15–17:00",
+  "ARC 1800|A-V|1ERS VIRAGES 1800": "1 09:15–17:10",
   "ARC 1800|A-V|Piste des Minis": "1 09:00–20:00",
-  "ARC 1800|A-B|ARPETTE 2": "0 09:10–16:50",
+  "ARC 1800|A-B|ARPETTE 2": "1 09:10–16:50",
   "ARC 1800|A-B|ARPETTE 3": "0 09:10–16:50",
   "ARC 1800|A-B|BELVEDERE 2": "1 09:00–17:00",
   "ARC 1800|A-B|CHANTEL": "1 09:00–16:55",
@@ -1015,37 +1015,37 @@
   "ARC 1800|A-B|TRAVERSEE 2": "1 09:00–16:50",
   "ARC 1800|A-R|CARRELEY": "0 09:05–16:50",
   "ARC 1800|A-R|COL DES FRETTES": "0 09:10–16:50",
-  "ARC 1800|A-R|FROIDE FONTAINE": "0 09:05–16:50",
-  "ARC 1800|A-R|GOLF": "0 09:00–16:55",
+  "ARC 1800|A-R|FROIDE FONTAINE": "1 09:05–16:50",
+  "ARC 1800|A-R|GOLF": "1 09:00–16:55",
   "ARC 1800|A-R|GRAND RENARD": "0 09:05–16:50",
   "ARC 1800|A-R|GRANDS MELEZES": "1 09:00–16:55",
-  "ARC 1800|A-R|LES COQS": "0 09:00–16:55",
+  "ARC 1800|A-R|LES COQS": "1 09:00–16:55",
   "ARC 1800|A-R|PETIT RENARD": "0 09:05–16:50",
   "ARC 1800|A-R|RECHES 1": "1 09:05–16:50",
   "ARC 1800|A-R|RECHES 2": "0 09:05–16:50",
-  "ARC 1800|A-R|VAGERE": "0 09:00–16:55",
+  "ARC 1800|A-R|VAGERE": "1 09:00–16:55",
   "ARC 1800|ZL-R|STADE DE SLALOM TETRAS": "0 09:00–16:55",
   "ARC 2000|TPH|AIGUILLE ROUGE..": "0 09:45–15:35",
   "ARC 2000|TC|VARET": "0 09:15–16:05",
-  "ARC 2000|TSDB|ARCABULLE": "1 09:05–16:20",
-  "ARC 2000|TSDB|PRE ST ESPRIT": "0 09:00–16:30",
+  "ARC 2000|TSDB|ARCABULLE": "0 09:05–16:20",
+  "ARC 2000|TSDB|PRE ST ESPRIT": "1 09:00–16:30",
   "ARC 2000|TSD|BOIS DE L'OURS.": "0 09:05–16:20",
   "ARC 2000|TSD|COMBORCIERE.": "0 09:00–16:25",
-  "ARC 2000|TSD|MARMOTTES.": "0 09:00–16:40",
-  "ARC 2000|TSD|PLAGNETTES.": "1 09:05–16:20",
+  "ARC 2000|TSD|MARMOTTES.": "1 09:00–16:40",
+  "ARC 2000|TSD|PLAGNETTES.": "0 09:05–16:20",
   "ARC 2000|TS|GRAND COL.": "0 09:30–16:05",
   "ARC 2000|TS|LANCHETTES": "0 09:05–16:15",
   "ARC 2000|TS|ST JACQUES.": "0 09:05–16:15",
-  "ARC 2000|TK|LAC DES COMBES": "0 08:45–16:15",
-  "ARC 2000|TK|RHODOS": "0 08:45–16:20",
+  "ARC 2000|TK|LAC DES COMBES": "1 08:45–16:15",
+  "ARC 2000|TK|RHODOS": "1 08:45–16:20",
   "ARC 2000|TR|ELDORADOR.": "1 09:00–16:45",
-  "ARC 2000|TR|ETERLOU": "0 09:20–16:25",
+  "ARC 2000|TR|ETERLOU": "1 09:20–16:25",
   "ARC 2000|TR|FLAMME OLYMPIQUE": "1 09:05–16:25",
   "ARC 2000|TLC|PLAN VERT.": "0 09:10–16:35",
   "ARC 2000|TB|CABRIOLET": "1 08:30–23:30",
   "ARC 2000|A-V|1ERE GLISSE 2000": "1 09:00–16:45",
   "ARC 2000|A-V|1ERS VIRAGES (BAS KL)": "0 09:05–16:45",
-  "ARC 2000|A-V|CHALETS": "0 09:05–17:10",
+  "ARC 2000|A-V|CHALETS": "1 09:05–17:10",
   "ARC 2000|A-V|ST JACQUES": "0 09:05–16:45",
   "ARC 2000|A-B|BOSSE DE LA FLAMME": "1 09:05–16:55",
   "ARC 2000|A-B|COL DE LA CHAL": "0 09:05–16:50",
@@ -1060,7 +1060,7 @@
   "ARC 2000|A-B|PLAN VERT": "0 09:05–16:50",
   "ARC 2000|A-B|RESERVOIR": "0 09:05–16:45",
   "ARC 2000|A-B|VALLEE DE L'ARC 1": "1 08:55–17:10",
-  "ARC 2000|A-B|VALLEE DE L'ARC 2": "0 09:05–16:50",
+  "ARC 2000|A-B|VALLEE DE L'ARC 2": "1 09:05–16:50",
   "ARC 2000|A-B|VALLEE DE L'ARC 3": "0 09:05–16:50",
   "ARC 2000|A-B|VALLEE DE L'ARC 4": "0 09:15–16:35",
   "ARC 2000|A-R|ARANDELIERES 1": "0 09:15–16:35",
@@ -1088,19 +1088,19 @@
   "PEISEY-VALLANDRY|TSD|DERBY": "0 09:15–16:25",
   "PEISEY-VALLANDRY|TSD|GRIZZLY": "0 09:00–16:25",
   "PEISEY-VALLANDRY|TSD|PEISEY": "1 09:00–16:30",
-  "PEISEY-VALLANDRY|TS|2300": "0 09:15–16:25",
+  "PEISEY-VALLANDRY|TS|2300": "1 09:15–16:25",
   "PEISEY-VALLANDRY|TS|PARCHEY": "1 08:50–16:15",
   "PEISEY-VALLANDRY|TK|1ER VIRAGES": "1 09:05–16:20",
-  "PEISEY-VALLANDRY|TK|CABRI.": "0 09:15–16:25",
+  "PEISEY-VALLANDRY|TK|CABRI.": "1 09:15–16:25",
   "PEISEY-VALLANDRY|TR|1ERE GLISSE": "1 09:05–16:20",
-  "PEISEY-VALLANDRY|A-V|1ERE GLISSE VALLANDRY": "0 09:15–17:00",
-  "PEISEY-VALLANDRY|A-V|1ERS VIRAGES VALLANDRY": "0 09:15–17:00",
+  "PEISEY-VALLANDRY|A-V|1ERE GLISSE VALLANDRY": "1 09:15–17:00",
+  "PEISEY-VALLANDRY|A-V|1ERS VIRAGES VALLANDRY": "1 09:15–17:00",
   "PEISEY-VALLANDRY|A-V|CABRI": "1 09:00–17:00",
   "PEISEY-VALLANDRY|A-B|BARMONT": "1 09:00–16:45",
   "PEISEY-VALLANDRY|A-B|BELVEDERE 1": "1 09:00–16:50",
   "PEISEY-VALLANDRY|A-B|FORET 1": "1 09:00–17:00",
   "PEISEY-VALLANDRY|A-B|FORET 2": "1 09:00–17:00",
-  "PEISEY-VALLANDRY|A-B|GRIVE": "0 09:00–16:55",
+  "PEISEY-VALLANDRY|A-B|GRIVE": "1 09:00–16:55",
   "PEISEY-VALLANDRY|A-B|MAITAZ": "1 09:00–16:50",
   "PEISEY-VALLANDRY|A-B|PARCHEY": "1 08:50–17:00",
   "PEISEY-VALLANDRY|A-B|PLAN BOIS": "1 09:00–16:50",
@@ -1115,7 +1115,7 @@
   "PEISEY-VALLANDRY|A-R|MYRTILLES": "1 09:00–16:55",
   "PEISEY-VALLANDRY|A-R|OURS": "1 09:00–16:55",
   "PEISEY-VALLANDRY|A-R|OURSON": "1 09:00–17:00",
-  "PEISEY-VALLANDRY|A-R|PERDRIX": "0 09:15–16:55",
+  "PEISEY-VALLANDRY|A-R|PERDRIX": "1 09:15–16:55",
   "PEISEY-VALLANDRY|A-N|BOSSES": "0 09:15–16:55",
   "PEISEY-VALLANDRY|A-N|ECUREUILS": "1 09:00–17:00",
   "VILLAROGER|TC|VILLAROGER.": "0 09:00–16:05",

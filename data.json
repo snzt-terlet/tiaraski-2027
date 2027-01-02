@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-02T11:50:00+01:00",
+ "bijgewerkt": "2027-01-02T12:49:00+01:00",
  "lawine": 4,
  "hoogte": {
   "nu": [
@@ -553,19 +553,19 @@
  ],
  "pistes": {
   "groen": [
-   9,
+   11,
    14
   ],
   "blauw": [
-   27,
+   35,
    49
   ],
   "rood": [
-   15,
+   19,
    35
   ],
   "zwart": [
-   2,
+   4,
    17
   ]
  },
@@ -577,8 +577,8 @@
      "naam": "Villaroger",
      "type": "gondel",
      "uren": "09:00–16:05",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     },
     {
      "naam": "Droset",
@@ -591,15 +591,15 @@
      "naam": "Rhonaz",
      "type": "sleeplift",
      "uren": "09:05–16:00",
-     "open": false,
+     "open": true,
      "opm": ""
     },
     {
      "naam": "Azure",
      "type": "touwlift",
      "uren": "09:10–16:00",
-     "open": false,
-     "opm": "Opening verwacht"
+     "open": true,
+     "opm": ""
     }
    ]
   },
@@ -1009,7 +1009,7 @@
   "ARC 1800|A-B|ARPETTE 3": "0 09:10–16:50",
   "ARC 1800|A-B|BELVEDERE 2": "1 09:00–17:00",
   "ARC 1800|A-B|CHANTEL": "1 09:00–16:55",
-  "ARC 1800|A-B|CHARMETTOGER": "0 09:00–16:45",
+  "ARC 1800|A-B|CHARMETTOGER": "1 09:00–16:45",
   "ARC 1800|A-B|L'ALPAGE": "1 09:00–16:55",
   "ARC 1800|A-B|MAITAZ": "1 09:00–16:50",
   "ARC 1800|A-B|TRAVERSEE 2": "1 09:00–16:50",
@@ -1118,16 +1118,16 @@
   "PEISEY-VALLANDRY|A-R|PERDRIX": "1 09:15–16:55",
   "PEISEY-VALLANDRY|A-N|BOSSES": "1 09:15–16:55",
   "PEISEY-VALLANDRY|A-N|ECUREUILS": "1 09:00–17:00",
-  "VILLAROGER|TC|VILLAROGER.": "0 09:00–16:05",
+  "VILLAROGER|TC|VILLAROGER.": "1 09:00–16:05",
   "VILLAROGER|TS|DROSET.": "0 09:05–16:20",
-  "VILLAROGER|TK|RHONAZ.": "0 09:05–16:00",
-  "VILLAROGER|TLC|AZURE": "0 09:10–16:00",
-  "VILLAROGER|A-V|1ERE GLISSE VILLAROGER": "0 09:10–16:35",
-  "VILLAROGER|A-B|LES LYS": "0 09:00–16:35",
-  "VILLAROGER|A-B|RHONAZ": "0 09:00–16:35",
-  "VILLAROGER|A-B|VILLAROGER": "0 09:15–17:30",
-  "VILLAROGER|A-R|AIGUILLE ROUGE.": "0 09:05–16:45",
-  "VILLAROGER|A-R|SOLLIERES": "0 09:00–16:35",
-  "VILLAROGER|A-N|SOLLIET": "0 09:00–16:35"
+  "VILLAROGER|TK|RHONAZ.": "1 09:05–16:00",
+  "VILLAROGER|TLC|AZURE": "1 09:10–16:00",
+  "VILLAROGER|A-V|1ERE GLISSE VILLAROGER": "1 09:10–16:35",
+  "VILLAROGER|A-B|LES LYS": "1 09:00–16:35",
+  "VILLAROGER|A-B|RHONAZ": "1 09:00–16:35",
+  "VILLAROGER|A-B|VILLAROGER": "1 09:15–17:30",
+  "VILLAROGER|A-R|AIGUILLE ROUGE.": "1 09:05–16:45",
+  "VILLAROGER|A-R|SOLLIERES": "1 09:00–16:35",
+  "VILLAROGER|A-N|SOLLIET": "1 09:00–16:35"
  }
 }
